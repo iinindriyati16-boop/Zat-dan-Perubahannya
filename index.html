@@ -1,0 +1,2736 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bahan Ajar IPA Interaktif: Zat dan Perubahannya (Kelas VII SMP) | Ibu Iin Indriyati</title>
+    <style>
+        /* =========================================================================
+           1. PALET WARNA EDUKATIF MODERN (INDIGO / BIRU SAINS & AKSEN TEAL)
+           ========================================================================= */
+        :root {
+            --sci-dark: #0f172a;
+            --sci-indigo: #1e1b4b;
+            --sci-primary: #3730a3;
+            --sci-blue: #2563eb;
+            --sci-light: #eef2ff;
+            --sci-border: #c7d2fe;
+
+            --teal-dark: #115e59;
+            --teal-main: #0d9488;
+            --teal-bright: #14b8a6;
+            --teal-light: #f0fdfa;
+            --teal-border: #99f6e4;
+
+            --emerald-dark: #065f46;
+            --emerald-main: #059669;
+            --emerald-light: #ecfdf5;
+            --emerald-border: #a7f3d0;
+
+            --amber-dark: #78350f;
+            --amber-main: #d97706;
+            --amber-gold: #fef08a;
+            --amber-light: #fffbeb;
+            --amber-border: #fde68a;
+
+            --danger-red: #dc2626;
+            --danger-light: #fef2f2;
+            --danger-border: #fecaca;
+
+            --bg-page: #f8fafc;
+            --card-white: #ffffff;
+            --text-dark: #0f172a;
+            --text-body: #334155;
+            --text-muted: #64748b;
+            --border-subtle: #e2e8f0;
+
+            --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+            --radius-lg: 18px;
+            --radius-md: 12px;
+            --shadow-sm: 0 4px 18px rgba(15, 23, 42, 0.05);
+            --shadow-md: 0 12px 28px rgba(55, 48, 163, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-page);
+            background-image:
+                radial-gradient(circle at 8% 8%, rgba(55, 48, 163, 0.06) 0%, transparent 45%),
+                radial-gradient(circle at 92% 92%, rgba(13, 148, 136, 0.07) 0%, transparent 45%);
+            color: var(--text-body);
+            line-height: 1.65;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        code, .mono {
+            font-family: var(--font-mono);
+        }
+
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        /* =========================================================================
+           2. HEADER RESMI, IDENTITAS PENYUSUN & NAVIGASI 4 TAB INTERAKTIF
+           ========================================================================= */
+        header {
+            background: linear-gradient(125deg, #0f172a 0%, #312e81 52%, #0f766e 100%);
+            color: #ffffff;
+            padding: 1.15rem 1rem 0.95rem;
+            box-shadow: 0 4px 22px rgba(15, 23, 42, 0.28);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.95rem;
+        }
+
+        .brand-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .brand-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: rgba(20, 184, 166, 0.18);
+            border: 1.5px solid rgba(153, 246, 228, 0.55);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.9rem;
+            flex-shrink: 0;
+        }
+
+        .meta-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 0.28rem;
+        }
+
+        .meta-pill {
+            display: inline-block;
+            background: rgba(15, 23, 42, 0.42);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 0.14rem 0.68rem;
+            border-radius: 999px;
+            font-size: 0.71rem;
+            font-weight: 800;
+            letter-spacing: 0.03em;
+            color: #e0e7ff;
+        }
+
+        .header-title {
+            font-size: 1.32rem;
+            font-weight: 800;
+            line-height: 1.25;
+            color: #ffffff;
+        }
+
+        .teacher-credit {
+            font-size: 0.86rem;
+            margin-top: 0.25rem;
+            color: #ccfbf1;
+        }
+
+        .teacher-credit strong {
+            background: #99f6e4;
+            color: #0f172a;
+            padding: 0.14rem 0.68rem;
+            border-radius: 6px;
+            font-weight: 800;
+        }
+
+        .btn-print {
+            background: rgba(255, 255, 255, 0.15);
+            color: #ffffff;
+            border: 1.5px solid rgba(255, 255, 255, 0.48);
+            padding: 0.6rem 1.05rem;
+            border-radius: 11px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: all 0.2s;
+        }
+
+        .btn-print:hover {
+            background: #99f6e4;
+            border-color: #99f6e4;
+            color: #0f172a;
+        }
+
+        .nav-tabs {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.5rem;
+            background: rgba(15, 23, 42, 0.42);
+            padding: 0.4rem;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: #e0e7ff;
+            padding: 0.68rem 0.7rem;
+            border-radius: 10px;
+            font-size: 0.83rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            text-align: center;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff;
+        }
+
+        .tab-btn.active {
+            background: #ffffff;
+            color: var(--sci-primary);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.24);
+        }
+
+        /* =========================================================================
+           3. KOMPONEN UMUM & TAB 1: MATERI & KONSEP INTI (ACCORDION + TABEL)
+           ========================================================================= */
+        main {
+            flex: 1;
+            padding: 1.75rem 1rem 3rem;
+        }
+
+        .tab-panel {
+            display: none;
+            animation: fadeIn 0.32s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card {
+            background: var(--card-white);
+            border-radius: var(--radius-lg);
+            padding: 1.55rem;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border-subtle);
+            margin-bottom: 1.5rem;
+        }
+
+        .pill {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.24rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 0.5rem;
+        }
+
+        .pill-indigo { background: var(--sci-light); color: var(--sci-primary); border: 1px solid var(--sci-border); }
+        .pill-teal { background: var(--teal-light); color: var(--teal-dark); border: 1px solid var(--teal-border); }
+        .pill-amber { background: var(--amber-light); color: var(--amber-dark); border: 1px solid var(--amber-border); }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--text-dark);
+            margin-bottom: 0.45rem;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.35rem;
+        }
+
+        .accordion-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            margin-top: 1rem;
+        }
+
+        .acc-item {
+            border: 1.5px solid #cbd5e1;
+            border-radius: 15px;
+            background: #f8fafc;
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        .acc-item.open {
+            border-color: var(--sci-primary);
+            background: #ffffff;
+            box-shadow: 0 6px 18px rgba(55, 48, 163, 0.1);
+        }
+
+        .acc-header {
+            width: 100%;
+            background: transparent;
+            border: none;
+            padding: 1.05rem 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            cursor: pointer;
+            text-align: left;
+            transition: background 0.18s;
+        }
+
+        .acc-header:hover {
+            background: var(--sci-light);
+        }
+
+        .acc-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        .acc-badge {
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+            background: linear-gradient(135deg, var(--sci-primary), var(--teal-main));
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.92rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .acc-tag {
+            background: var(--teal-light);
+            border: 1px solid var(--teal-border);
+            color: var(--teal-dark);
+            font-weight: 800;
+            font-size: 0.78rem;
+            padding: 0.24rem 0.72rem;
+            border-radius: 8px;
+            white-space: nowrap;
+        }
+
+        .acc-body {
+            display: none;
+            padding: 1.2rem 1.35rem 1.4rem;
+            border-top: 1px solid #e2e8f0;
+            background: #ffffff;
+            animation: fadeIn 0.25s ease;
+        }
+
+        .acc-item.open .acc-body {
+            display: block;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.15rem;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.85rem;
+        }
+
+        .info-panel-dark {
+            background: #0f172a;
+            color: #f8fafc;
+            border-radius: 13px;
+            padding: 1.05rem 1.2rem;
+            border-left: 4px solid var(--teal-bright);
+        }
+
+        .info-panel-dark .panel-head {
+            font-size: 0.98rem;
+            font-weight: 800;
+            color: #5eead4;
+            margin-bottom: 0.45rem;
+        }
+
+        .info-panel-dark ul {
+            font-size: 0.84rem;
+            padding-left: 1.15rem;
+            color: #cbd5e1;
+        }
+
+        .info-panel-dark li {
+            margin-bottom: 0.32rem;
+        }
+
+        .info-panel-light {
+            background: var(--sci-light);
+            border: 1.5px solid var(--sci-border);
+            border-radius: 13px;
+            padding: 1.05rem 1.2rem;
+            color: var(--sci-dark);
+            font-size: 0.85rem;
+        }
+
+        .info-panel-light ul {
+            padding-left: 1.15rem;
+            margin-top: 0.35rem;
+        }
+
+        .info-panel-light li {
+            margin-bottom: 0.32rem;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 0.85rem;
+            border-radius: 12px;
+            border: 1px solid #cbd5e1;
+        }
+
+        table.sci-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+            background: #ffffff;
+        }
+
+        table.sci-table th {
+            background: var(--sci-primary);
+            color: #ffffff;
+            text-align: left;
+            padding: 0.72rem 0.95rem;
+            font-weight: 800;
+        }
+
+        table.sci-table td {
+            padding: 0.68rem 0.95rem;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: top;
+        }
+
+        table.sci-table tr:nth-child(even) td {
+            background: #f8fafc;
+        }
+
+        /* =========================================================================
+           4. TAB 2: LAB VIRTUAL ZAT & MASSA JENIS (3 SIMULASI INTERAKTIF)
+           ========================================================================= */
+        .lab-panel {
+            background: linear-gradient(135deg, #eef2ff 0%, #ffffff 55%, #f0fdfa 100%);
+            border: 2px solid var(--sci-border);
+            border-radius: var(--radius-lg);
+            padding: 1.5rem;
+            margin-bottom: 1.65rem;
+        }
+
+        .tool-tabs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.5rem;
+            margin: 1rem 0 1.15rem;
+        }
+
+        .tool-btn {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            color: #334155;
+            padding: 0.65rem 0.75rem;
+            border-radius: 11px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.18s;
+            text-align: center;
+        }
+
+        .tool-btn:hover {
+            border-color: var(--sci-primary);
+            background: var(--sci-light);
+        }
+
+        .tool-btn.active {
+            background: var(--sci-primary);
+            border-color: var(--sci-primary);
+            color: #ffffff;
+            box-shadow: 0 3px 10px rgba(55, 48, 163, 0.24);
+        }
+
+        .sim-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 1.35rem;
+            align-items: stretch;
+        }
+
+        .sim-stage-dark {
+            background: #0f172a;
+            color: #f8fafc;
+            border-radius: 16px;
+            padding: 1.15rem;
+            border: 1.5px solid #334155;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.8rem;
+        }
+
+        .control-box {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 15px;
+            padding: 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.85rem;
+        }
+
+        .canvas-box {
+            width: 100%;
+            height: 230px;
+            border-radius: 12px;
+            background: #020617;
+            border: 1px solid #334155;
+            display: block;
+        }
+
+        .slider-wrap {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 0.85rem 1rem;
+        }
+
+        .slider-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.45rem;
+            font-size: 0.84rem;
+            font-weight: 800;
+            color: var(--sci-primary);
+        }
+
+        input[type="range"].sci-slider {
+            width: 100%;
+            accent-color: var(--sci-primary);
+            cursor: pointer;
+            height: 8px;
+        }
+
+        .preset-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-top: 0.55rem;
+        }
+
+        .mini-chip {
+            background: var(--sci-light);
+            border: 1px solid var(--sci-border);
+            color: var(--sci-primary);
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 0.28rem 0.65rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .mini-chip:hover {
+            background: var(--sci-primary);
+            color: #ffffff;
+        }
+
+        .status-badge-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.65rem;
+        }
+
+        .stat-box {
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 11px;
+            padding: 0.65rem 0.85rem;
+        }
+
+        .stat-box .lbl {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            display: block;
+        }
+
+        .stat-box .val {
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: var(--text-dark);
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 800;
+            color: var(--sci-primary);
+            margin-bottom: 0.35rem;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .measure-input, .sci-select {
+            flex: 1;
+            width: 100%;
+            padding: 0.58rem 0.8rem;
+            border: 1.5px solid #94a3b8;
+            border-radius: 10px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            background: #ffffff;
+        }
+
+        .measure-input {
+            font-family: var(--font-mono);
+        }
+
+        .measure-input:focus, .sci-select:focus {
+            outline: none;
+            border-color: var(--sci-primary);
+            box-shadow: 0 0 0 3px rgba(55, 48, 163, 0.14);
+        }
+
+        .unit-tag {
+            background: var(--sci-light);
+            border: 1.5px solid var(--sci-border);
+            color: var(--sci-primary);
+            padding: 0.58rem 0.8rem;
+            border-radius: 10px;
+            font-family: var(--font-mono);
+            font-size: 0.84rem;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .btn-primary-teal {
+            background: linear-gradient(90deg, var(--teal-dark), var(--teal-main));
+            color: #ffffff;
+            border: none;
+            padding: 0.72rem 1rem;
+            border-radius: 11px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(13, 148, 136, 0.25);
+            transition: transform 0.15s;
+        }
+
+        .btn-primary-teal:hover {
+            transform: translateY(-1px);
+        }
+
+        .btn-secondary-indigo {
+            background: var(--sci-light);
+            color: var(--sci-primary);
+            border: 1.5px solid var(--sci-border);
+            padding: 0.65rem 1rem;
+            border-radius: 11px;
+            font-size: 0.83rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .btn-secondary-indigo:hover {
+            background: var(--sci-primary);
+            color: #ffffff;
+        }
+
+        /* Simulasi 3: Mini-game Sortir Perubahan Fisika vs Kimia */
+        .sort-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.85rem;
+            margin-top: 0.95rem;
+        }
+
+        .sort-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 0.95rem 1.05rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 0.65rem;
+        }
+
+        .sort-card.is-correct {
+            border-color: var(--emerald-main);
+            background: var(--emerald-light);
+        }
+
+        .sort-card.is-wrong {
+            border-color: var(--danger-red);
+            background: var(--danger-light);
+        }
+
+        .sort-btn-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+        }
+
+        .sort-choice-btn {
+            padding: 0.52rem 0.6rem;
+            border-radius: 9px;
+            border: 1.5px solid #cbd5e1;
+            background: #f8fafc;
+            font-size: 0.8rem;
+            font-weight: 800;
+            cursor: pointer;
+            color: #334155;
+            transition: all 0.15s;
+        }
+
+        .sort-choice-btn:hover {
+            border-color: var(--sci-primary);
+            background: var(--sci-light);
+        }
+
+        .sort-choice-btn.active-fisika {
+            background: var(--sci-primary);
+            border-color: var(--sci-primary);
+            color: #ffffff;
+        }
+
+        .sort-choice-btn.active-kimia {
+            background: var(--teal-dark);
+            border-color: var(--teal-dark);
+            color: #ffffff;
+        }
+
+        .sort-exp-txt {
+            font-size: 0.79rem;
+            line-height: 1.45;
+            color: var(--text-dark);
+            display: none;
+        }
+
+        .sort-exp-txt.show {
+            display: block;
+            animation: fadeIn 0.2s ease;
+        }
+
+        /* =========================================================================
+           5. TAB 3: CONTOH SOAL & PEMBAHASAN BERTAHAP (5 SOAL URAIAN)
+           ========================================================================= */
+        .ex-card {
+            background: #ffffff;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .ex-head {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .ex-num {
+            background: var(--sci-primary);
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 0.25rem 0.75rem;
+            border-radius: 8px;
+        }
+
+        .ex-topic {
+            background: var(--teal-light);
+            color: var(--teal-dark);
+            border: 1px solid var(--teal-border);
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.2rem 0.7rem;
+            border-radius: 8px;
+        }
+
+        .ex-q-text {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+            white-space: pre-line;
+        }
+
+        .btn-sol {
+            background: var(--sci-primary);
+            color: #ffffff;
+            border: none;
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-sol:hover {
+            background: var(--teal-dark);
+        }
+
+        .ex-sol-box {
+            display: none;
+            margin-top: 1rem;
+            background: var(--sci-light);
+            border-left: 4px solid var(--sci-primary);
+            border-radius: 0 12px 12px 0;
+            padding: 1rem 1.25rem;
+            font-size: 0.88rem;
+        }
+
+        .ex-sol-box.open {
+            display: block;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .sol-step {
+            padding-bottom: 0.55rem;
+            margin-bottom: 0.55rem;
+            border-bottom: 1px solid var(--sci-border);
+        }
+
+        .sol-step:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .sol-lbl {
+            font-weight: 800;
+            color: var(--sci-primary);
+            display: inline-block;
+            min-width: 175px;
+        }
+
+        .final-ans-pill {
+            display: inline-block;
+            background: #ffffff;
+            border: 1.5px solid var(--teal-main);
+            color: var(--teal-dark);
+            padding: 0.3rem 0.75rem;
+            border-radius: 8px;
+            font-weight: 800;
+        }
+
+        /* =========================================================================
+           6. TAB 4: LATIHAN SOAL EVALUASI INTERAKTIF (10 BUTIR)
+           ========================================================================= */
+        .student-bar {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 0.8fr auto;
+            gap: 0.85rem;
+            align-items: end;
+            background: var(--sci-light);
+            border: 1px solid var(--sci-border);
+            padding: 1rem;
+            border-radius: 14px;
+            margin-bottom: 1rem;
+        }
+
+        .field-group label {
+            display: block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--sci-primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .field-group input {
+            width: 100%;
+            padding: 0.55rem 0.85rem;
+            border-radius: 9px;
+            border: 1px solid #a5b4fc;
+            font-size: 0.9rem;
+            background: #ffffff;
+        }
+
+        .progress-badge {
+            background: #ffffff;
+            border: 1.5px solid var(--sci-primary);
+            padding: 0.55rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            color: var(--sci-primary);
+            text-align: center;
+            white-space: nowrap;
+        }
+
+        .q-jump-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.45rem;
+            margin-bottom: 1.25rem;
+            padding: 0.75rem;
+            background: #f1f5f9;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            align-items: center;
+        }
+
+        .q-dots-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            align-items: center;
+        }
+
+        .q-dot {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            border: 1.5px solid #cbd5e1;
+            background: #ffffff;
+            color: #334155;
+            font-weight: 800;
+            font-size: 0.82rem;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .q-dot.answered {
+            background: var(--sci-light);
+            border-color: var(--sci-primary);
+            color: var(--sci-primary);
+        }
+
+        .q-dot.ok {
+            background: var(--emerald-main);
+            border-color: var(--emerald-main);
+            color: #ffffff;
+        }
+
+        .q-dot.bad {
+            background: var(--danger-red);
+            border-color: var(--danger-red);
+            color: #ffffff;
+        }
+
+        .btn-shuffle {
+            background: var(--teal-light);
+            border: 1.5px solid var(--teal-border);
+            color: var(--teal-dark);
+            padding: 0.45rem 0.85rem;
+            border-radius: 9px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .btn-shuffle:hover {
+            background: var(--teal-main);
+            color: #ffffff;
+        }
+
+        .quiz-card {
+            background: #ffffff;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 1.35rem;
+            margin-bottom: 1.15rem;
+            scroll-margin-top: 155px;
+        }
+
+        .quiz-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.65rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .quiz-num-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 800;
+            font-size: 0.85rem;
+            color: var(--sci-primary);
+        }
+
+        .quiz-num-label span {
+            width: 30px;
+            height: 30px;
+            border-radius: 8px;
+            background: var(--sci-light);
+            border: 1px solid var(--sci-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quiz-q {
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--text-dark);
+            margin-bottom: 0.9rem;
+            white-space: pre-line;
+        }
+
+        .opts-col {
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .opt-btn {
+            width: 100%;
+            text-align: left;
+            background: #f8fafc;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 11px;
+            padding: 0.7rem 0.95rem;
+            font-size: 0.88rem;
+            color: #334155;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            transition: all 0.15s ease;
+        }
+
+        .opt-btn:hover:not(:disabled) {
+            background: var(--sci-light);
+            border-color: var(--sci-primary);
+        }
+
+        .opt-btn.selected {
+            background: var(--sci-light);
+            border-color: var(--sci-primary);
+            color: var(--sci-indigo);
+            font-weight: 700;
+        }
+
+        .opt-btn.correct {
+            background: var(--emerald-light);
+            border-color: var(--emerald-main);
+            color: var(--emerald-dark);
+            font-weight: 700;
+        }
+
+        .opt-btn.wrong {
+            background: var(--danger-light);
+            border-color: var(--danger-red);
+            color: #991b1b;
+            font-weight: 700;
+        }
+
+        .opt-left {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .opt-letter {
+            width: 26px;
+            height: 26px;
+            border-radius: 7px;
+            background: #ffffff;
+            border: 1px solid #94a3b8;
+            font-size: 0.78rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .opt-btn.selected .opt-letter {
+            background: var(--sci-primary);
+            color: #ffffff;
+            border-color: var(--sci-primary);
+        }
+
+        .opt-btn.correct .opt-letter {
+            background: var(--emerald-main);
+            color: #ffffff;
+            border-color: var(--emerald-main);
+        }
+
+        .opt-btn.wrong .opt-letter {
+            background: var(--danger-red);
+            color: #ffffff;
+            border-color: var(--danger-red);
+        }
+
+        .quiz-exp {
+            margin-top: 0.9rem;
+            padding: 0.85rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            background: var(--amber-light);
+            border: 1px solid var(--amber-border);
+            color: var(--amber-dark);
+        }
+
+        .quiz-exp.is-ok {
+            background: var(--emerald-light);
+            border-color: var(--emerald-border);
+            color: var(--emerald-dark);
+        }
+
+        .result-banner {
+            display: none;
+            background: linear-gradient(125deg, #0f172a 0%, #312e81 52%, #0f766e 100%);
+            color: #ffffff;
+            border-radius: 18px;
+            padding: 1.75rem;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-md);
+        }
+
+        .result-banner.show {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.25rem;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .score-card {
+            background: #ffffff;
+            color: var(--sci-primary);
+            padding: 1rem 1.75rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .score-card .big-score {
+            font-size: 2.75rem;
+            font-weight: 900;
+            line-height: 1.1;
+            display: block;
+            font-family: var(--font-mono);
+        }
+
+        .quiz-footer-btns {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .btn-submit-eval {
+            background: linear-gradient(90deg, var(--sci-primary), var(--teal-main));
+            color: #ffffff;
+            border: none;
+            padding: 0.85rem 1.5rem;
+            border-radius: 12px;
+            font-size: 0.92rem;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(55, 48, 163, 0.28);
+        }
+
+        .btn-submit-eval:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .btn-reset-eval {
+            background: #e2e8f0;
+            color: #1e293b;
+            border: none;
+            padding: 0.85rem 1.25rem;
+            border-radius: 12px;
+            font-size: 0.88rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .warn-banner {
+            display: none;
+            background: #fef3c7;
+            border: 1px solid #f59e0b;
+            color: #92400e;
+            padding: 0.75rem 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-top: 0.75rem;
+        }
+
+        /* =========================================================================
+           7. FOOTER, RESPONSIF & PRINT STYLESHEET (HANDOUT / LKPD)
+           ========================================================================= */
+        footer {
+            background: #ffffff;
+            border-top: 1px solid var(--border-subtle);
+            padding: 1.25rem 1rem;
+            text-align: center;
+            font-size: 0.83rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 920px) {
+            .grid-2, .grid-3, .sim-grid, .sort-grid, .tool-tabs, .status-badge-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-tabs {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .student-bar {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media print {
+            header, .nav-tabs, .btn-print, .quiz-footer-btns, .lab-panel, .q-jump-bar, footer {
+                display: none !important;
+            }
+            .tab-panel {
+                display: block !important;
+            }
+            .acc-body, .ex-sol-box {
+                display: block !important;
+            }
+            body {
+                background: #ffffff !important;
+            }
+            .card, .quiz-card, .ex-card, .acc-item {
+                box-shadow: none !important;
+                border: 1px solid #94a3b8 !important;
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =========================================================================
+         HEADER RESMI & IDENTITAS PENYUSUN
+         ========================================================================= -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="brand-wrap">
+                    <div class="brand-icon" aria-hidden="true">🧊</div>
+                    <div>
+                        <div class="meta-badges">
+                            <span class="meta-pill">Ilmu Pengetahuan Alam (IPA)</span>
+                            <span class="meta-pill">IPA SMP Kelas VII • Fase D • Kurikulum Merdeka</span>
+                        </div>
+                        <h1 class="header-title">Zat dan Perubahannya</h1>
+                        <p class="teacher-credit">IPA SMP Kelas VII (Fase D • Kurikulum Merdeka) &nbsp;|&nbsp; Disusun oleh: <strong>Ibu Iin Indriyati</strong></p>
+                    </div>
+                </div>
+                <button class="btn-print" onclick="window.print()" title="Cetak bahan ajar atau simpan sebagai PDF/LKPD">
+                    🖨️ Cetak PDF / LKPD
+                </button>
+            </div>
+
+            <!-- Navigasi 4 Tab Interaktif Utama -->
+            <nav class="nav-tabs" role="tablist">
+                <button class="tab-btn active" id="tab-btn-1" onclick="switchTab(1)">
+                    📘 1. Materi &amp; Konsep Inti
+                </button>
+                <button class="tab-btn" id="tab-btn-2" onclick="switchTab(2)">
+                    🧪 2. Lab Virtual Zat &amp; Massa Jenis
+                </button>
+                <button class="tab-btn" id="tab-btn-3" onclick="switchTab(3)">
+                    💡 3. Contoh Soal &amp; Pembahasan (5)
+                </button>
+                <button class="tab-btn" id="tab-btn-4" onclick="switchTab(4)">
+                    ✍️ 4. Latihan Soal Evaluasi (10)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- =========================================================================
+         KONTEN UTAMA
+         ========================================================================= -->
+    <main class="container">
+
+        <!-- =====================================================================
+             TAB 1: MATERI & KONSEP INTI (5 KARTU ACCORDION + TABEL PERBANDINGAN)
+             ===================================================================== -->
+        <section id="panel-1" class="tab-panel active">
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;">
+                    <div>
+                        <span class="pill pill-indigo">Peta Konsep Materi • Klik Kartu untuk Membuka / Menutup</span>
+                        <h2>Lima Konsep Utama Zat dan Perubahannya</h2>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">
+                            Klik setiap kartu materi di bawah ini untuk mempelajari model partikel zat, kalor pada perubahan wujud, perubahan fisika vs kimia, kerapatan/massa jenis, serta klasifikasi materi:
+                        </p>
+                    </div>
+                    <button class="btn-sol" id="btn-toggle-all-acc" onclick="toggleAllAcc()">Buka Semua Kartu Materi</button>
+                </div>
+
+                <div class="accordion-list" id="accordion-container">
+                    <!-- Diisi otomatis melalui JavaScript -->
+                </div>
+            </div>
+
+            <!-- Tabel Perbandingan Ringkas Sifat Partikel Zat Padat, Cair, dan Gas -->
+            <div class="card">
+                <span class="pill pill-teal">Ringkasan Perbandingan Cepat</span>
+                <h2>Tabel Perbandingan Sifat Partikel Zat Padat, Cair, dan Gas</h2>
+                <div class="table-wrap">
+                    <table class="sci-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 22%;">Aspek Pembanding</th>
+                                <th style="width: 26%;">Zat Padat (Solid)</th>
+                                <th style="width: 26%;">Zat Cair (Liquid)</th>
+                                <th style="width: 26%;">Zat Gas (Gas)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Susunan &amp; Jarak Partikel</strong></td>
+                                <td>Sangat rapat, teratur, dan jarak antarpartikel sangat berdekatan.</td>
+                                <td>Agak renggang, tidak teratur, masih ada celah kecil antarpartikel.</td>
+                                <td>Sangat berjauhan, sangat renggang, dan tersebar acak mengisi seluruh ruang.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Gaya Tarik Antarpartikel</strong></td>
+                                <td>Sangat kuat sehingga partikel tidak dapat berpindah tempat.</td>
+                                <td>Agak lemah (lebih lemah dari zat padat, lebih kuat dari gas).</td>
+                                <td>Sangat lemah (hampir tidak ada gaya tarik antarpartikel).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Gerak Partikel</strong></td>
+                                <td>Hanya bergetar dan berputar di tempatnya (posisi tetap).</td>
+                                <td>Bergerak bebas terbatas, dapat bergeser dan meluncur satu sama lain.</td>
+                                <td>Bergerak sangat bebas, acak, dan berkecepatan tinggi ke segala arah.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bentuk</strong></td>
+                                <td><strong>Tetap</strong> (tidak mengikuti bentuk wadahnya).</td>
+                                <td><strong>Berubah</strong> mengikuti bentuk wadahnya.</td>
+                                <td><strong>Berubah</strong> memenuhi seluruh bentuk wadahnya.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Volume</strong></td>
+                                <td><strong>Tetap</strong> (sukar dimampatkan).</td>
+                                <td><strong>Tetap</strong> (sukar dimampatkan).</td>
+                                <td><strong>Berubah</strong> sesuai volume wadah (mudah dimampatkan).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Contoh Zat</strong></td>
+                                <td>Es batu, besi, kayu, batu bata, garam dapur.</td>
+                                <td>Air murni, minyak goreng, alkohol, raksa.</td>
+                                <td>Uap air, oksigen (O<sub>2</sub>), karbon dioksida (CO<sub>2</sub>), udara.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 2: LAB VIRTUAL ZAT & MASSA JENIS (3 SIMULATOR INTERAKTIF)
+             ===================================================================== -->
+        <section id="panel-2" class="tab-panel">
+
+            <!-- SIMULATOR 1: SIMULASI PARTIKEL & PERUBAHAN WUJUD ZAT -->
+            <div class="lab-panel">
+                <span class="pill pill-indigo">Simulator Interaktif 1 • Model Partikel &amp; Perubahan Wujud Zat</span>
+                <h2>Simulasi Partikel &amp; Perubahan Wujud Zat (Pemanasan / Pendinginan)</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted);">
+                    Pilih zat yang ingin diamati lalu geser <strong>Slider Suhu</strong> untuk mengamati perubahan susunan partikel, kecepatan gerak partikel, wujud zat, serta arah aliran kalor secara real-time!
+                </p>
+
+                <div class="tool-tabs">
+                    <button class="tool-btn active" id="sub-btn-water" onclick="selectSubstance('water')">💧 Air (Titik Leleh 0&deg;C • Didih 100&deg;C)</button>
+                    <button class="tool-btn" id="sub-btn-alcohol" onclick="selectSubstance('alcohol')">🧪 Alkohol Etanol (Leleh &minus;114&deg;C • Didih 78&deg;C)</button>
+                    <button class="tool-btn" id="sub-btn-iron" onclick="selectSubstance('iron')">🔩 Logam Besi (Leleh 1.538&deg;C • Didih 2.862&deg;C)</button>
+                </div>
+
+                <div class="sim-grid">
+                    <div class="sim-stage-dark">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 0.86rem; font-weight: 800; color: #5eead4;" id="part-stage-title">Wadah Pengamatan Mikroskopis: Air (H₂O)</span>
+                            <span style="font-size: 0.82rem; font-family: var(--font-mono); background: rgba(255,255,255,0.14); padding: 0.22rem 0.7rem; border-radius: 7px; color: #fef08a; font-weight: 800;" id="part-temp-badge">Suhu: 25 °C</span>
+                        </div>
+
+                        <canvas id="particle-canvas" class="canvas-box" width="540" height="230"></canvas>
+
+                        <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 10px; padding: 0.68rem 0.85rem; font-size: 0.81rem; color: #e2e8f0;" id="part-behavior-note">
+                            Perilaku Partikel: Partikel bergerak bebas saling bergeser dengan jarak agak renggang.
+                        </div>
+                    </div>
+
+                    <div class="control-box">
+                        <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+                            <div class="slider-wrap">
+                                <div class="slider-header">
+                                    <span>🌡️ Atur Suhu Zat:</span>
+                                    <span id="slider-temp-lbl" class="mono" style="font-size: 1rem;">25 °C</span>
+                                </div>
+                                <input type="range" id="temp-slider" class="sci-slider" min="-20" max="120" value="25" oninput="onTempSliderChange(this.value)">
+                                <div class="preset-row" id="temp-presets"></div>
+                            </div>
+
+                            <div class="status-badge-grid">
+                                <div class="stat-box">
+                                    <span class="lbl">Wujud Zat Saat Ini</span>
+                                    <span class="val" id="stat-phase" style="color: var(--sci-primary);">Zat Cair (Liquid)</span>
+                                </div>
+                                <div class="stat-box">
+                                    <span class="lbl">Aliran Kalor</span>
+                                    <span class="val" id="stat-heat" style="color: var(--teal-dark);">Suhu Stabil</span>
+                                </div>
+                            </div>
+
+                            <div class="stat-box" style="background: var(--amber-light); border-color: var(--amber-border);">
+                                <span class="lbl" style="color: var(--amber-dark);">Proses Perubahan Wujud Terakhir</span>
+                                <span class="val" id="stat-process" style="font-size: 0.86rem; color: var(--amber-dark);">Belum terjadi perubahan wujud</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULATOR 2: LABORATORIUM VIRTUAL MASSA JENIS & UJI APUNG-TENGGELAM -->
+            <div class="lab-panel" style="background: linear-gradient(135deg, #f0fdfa 0%, #ffffff 55%, #eef2ff 100%); border-color: var(--teal-border);">
+                <span class="pill pill-teal">Simulator Interaktif 2 • Massa Jenis (&rho; = m / V) &amp; Hukum Archimedes</span>
+                <h2>Laboratorium Virtual Massa Jenis &amp; Uji Apung–Melayang–Tenggelam</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted);">
+                    Pilih benda uji (atau pilih mode <strong>Kustom</strong> untuk memasukkan massa dan volume sendiri) serta pilih jenis zat cair di dalam gelas ukur untuk mengamati posisi benda dan perhitungan massa jenisnya!
+                </p>
+
+                <div class="sim-grid" style="margin-top: 1rem;">
+                    <div class="sim-stage-dark">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 0.86rem; font-weight: 800; color: #5eead4;" id="dens-stage-title">Uji Gelas Ukur: Es Batu dalam Air</span>
+                            <span style="font-size: 0.78rem; background: rgba(255,255,255,0.14); padding: 0.22rem 0.7rem; border-radius: 7px; color: #fef08a; font-weight: 800;" id="dens-state-pill">Status: MENGAPUNG</span>
+                        </div>
+
+                        <svg id="density-svg" viewBox="0 0 540 245" width="100%" height="240"></svg>
+
+                        <div style="background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); border-radius: 10px; padding: 0.68rem 0.85rem; font-size: 0.81rem; color: #e2e8f0;" id="dens-reason-bar">
+                            Analisis: Massa jenis es batu (0,92 g/cm³) lebih kecil daripada massa jenis air (1,00 g/cm³) sehingga es batu mengapung.
+                        </div>
+                    </div>
+
+                    <div class="control-box">
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                            <div class="input-group">
+                                <label for="sel-dens-obj">1. Pilih Benda Uji:</label>
+                                <select id="sel-dens-obj" class="sci-select" onchange="onDensityPresetChange()">
+                                    <option value="ice">🧊 Es Batu (ρ = 0,92 g/cm³ | m = 46 g, V = 50 cm³)</option>
+                                    <option value="wood">🪵 Kayu Jati (ρ = 0,70 g/cm³ | m = 35 g, V = 50 cm³)</option>
+                                    <option value="alu">🥫 Aluminium (ρ = 2,70 g/cm³ | m = 135 g, V = 50 cm³)</option>
+                                    <option value="iron">🔩 Besi (ρ = 7,87 g/cm³ | m = 393,5 g, V = 50 cm³)</option>
+                                    <option value="oil_drop">🟡 Tetesan Minyak Goreng (ρ = 0,80 g/cm³ | m = 40 g, V = 50 cm³)</option>
+                                    <option value="custom">✏️ Mode Kustom (Input Massa &amp; Volume Sendiri)</option>
+                                </select>
+                            </div>
+
+                            <div class="grid-2" style="gap: 0.65rem;">
+                                <div class="input-group">
+                                    <label for="in-dens-m">Massa Benda (m):</label>
+                                    <div class="input-row">
+                                        <input type="number" step="any" min="0.1" id="in-dens-m" class="measure-input" value="46" oninput="updateDensityLab()">
+                                        <span class="unit-tag">g</span>
+                                    </div>
+                                </div>
+                                <div class="input-group">
+                                    <label for="in-dens-v">Volume Benda (V):</label>
+                                    <div class="input-row">
+                                        <input type="number" step="any" min="0.1" id="in-dens-v" class="measure-input" value="50" oninput="updateDensityLab()">
+                                        <span class="unit-tag">cm³</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="input-group">
+                                <label for="sel-dens-liq">2. Pilih Zat Cair di Gelas Ukur:</label>
+                                <select id="sel-dens-liq" class="sci-select" onchange="updateDensityLab()">
+                                    <option value="1.00" data-name="Air Murni" data-color="rgba(56, 189, 248, 0.42)">💧 Air Murni (ρ = 1,00 g/cm³ = 1.000 kg/m³)</option>
+                                    <option value="0.80" data-name="Minyak Goreng" data-color="rgba(250, 204, 21, 0.42)">🌻 Minyak Goreng (ρ = 0,80 g/cm³ = 800 kg/m³)</option>
+                                    <option value="1.26" data-name="Gliserin" data-color="rgba(167, 139, 250, 0.42)">🧪 Gliserin Kental (ρ = 1,26 g/cm³ = 1.260 kg/m³)</option>
+                                </select>
+                            </div>
+
+                            <div class="status-badge-grid">
+                                <div class="stat-box" style="background: var(--sci-light); border-color: var(--sci-border);">
+                                    <span class="lbl">Massa Jenis Benda (CGS)</span>
+                                    <span class="val mono" id="out-rho-cgs" style="color: var(--sci-primary);">0,92 g/cm³</span>
+                                </div>
+                                <div class="stat-box" style="background: var(--teal-light); border-color: var(--teal-border);">
+                                    <span class="lbl">Massa Jenis Benda (SI)</span>
+                                    <span class="val mono" id="out-rho-si" style="color: var(--teal-dark);">920 kg/m³</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULATOR 3: KLASIFIKASI CEPAT PERUBAHAN FISIKA VS KIMIA -->
+            <div class="lab-panel" style="background: linear-gradient(135deg, #fffbeb 0%, #ffffff 60%, #eef2ff 100%); border-color: var(--amber-border);">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem;">
+                    <div>
+                        <span class="pill pill-amber">Simulator Interaktif 3 • Mini-Game Sortir Cepat</span>
+                        <h2>Klasifikasi Cepat: Perubahan Fisika vs Perubahan Kimia</h2>
+                        <p style="font-size: 0.88rem; color: var(--text-muted);">
+                            Klik tombol <strong>Perubahan Fisika</strong> atau <strong>Perubahan Kimia</strong> pada keenam peristiwa sehari-hari berikut untuk mendapatkan umpan balik instan!
+                        </p>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 0.65rem;">
+                        <span class="progress-badge" id="sort-score-badge">Skor Benar: 0 / 6</span>
+                        <button class="btn-secondary-indigo" onclick="resetSortGame()">🔄 Reset Sortir</button>
+                    </div>
+                </div>
+
+                <div class="sort-grid" id="sort-game-grid">
+                    <!-- Diisi otomatis melalui JavaScript -->
+                </div>
+            </div>
+
+        </section>
+
+        <!-- =====================================================================
+             TAB 3: CONTOH SOAL & PEMBAHASAN BERTAHAP (5 SOAL URAIAN)
+             ===================================================================== -->
+        <section id="panel-3" class="tab-panel">
+            <div class="card">
+                <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem;">
+                    <div>
+                        <span class="pill pill-indigo">Panduan Langkah Sistematis • HOTS &amp; Hitungan Kelas VII</span>
+                        <h2>Contoh Soal &amp; Pembahasan Bertahap (5 Butir Soal Uraian)</h2>
+                        <p style="font-size: 0.88rem; color: var(--text-muted);">
+                            Klik tombol <strong>"Tampilkan Pembahasan"</strong> pada masing-masing soal untuk melihat uraian lengkap mulai dari <em>Diketahui, Ditanya, Rumus/Konsep, Langkah Penyelesaian, hingga Kesimpulan Jawaban</em>.
+                        </p>
+                    </div>
+                    <button class="btn-sol" id="btn-toggle-all-ex" onclick="toggleAllExamples()">Tampilkan Semua Pembahasan</button>
+                </div>
+
+                <div id="examples-container">
+                    <!-- Diisi otomatis melalui JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- =====================================================================
+             TAB 4: LATIHAN SOAL EVALUASI INTERAKTIF (10 BUTIR)
+             ===================================================================== -->
+        <section id="panel-4" class="tab-panel">
+            <div class="card">
+                <span class="pill pill-teal">Evaluasi Mandiri Siswa • Skala 0–100</span>
+                <h2>Latihan Soal Evaluasi — Bab Zat dan Perubahannya (10 Butir)</h2>
+                <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1rem;">
+                    Isilah Nama Siswa, Kelas, dan Nomor Absen terlebih dahulu, jawab seluruh 10 soal pilihan ganda berikut, lalu klik <strong>"Periksa Jawaban &amp; Hitung Skor"</strong> untuk mengetahui nilai otomatis beserta kunci jawaban dan pembahasannya.
+                </p>
+
+                <!-- Kolom Identitas Siswa (Nama Siswa, Kelas, No. Absen) -->
+                <div class="student-bar">
+                    <div class="field-group">
+                        <label for="siswa-nama">Nama Siswa:</label>
+                        <input type="text" id="siswa-nama" placeholder="Ketik nama lengkapmu...">
+                    </div>
+                    <div class="field-group">
+                        <label for="siswa-kelas">Kelas:</label>
+                        <input type="text" id="siswa-kelas" placeholder="Contoh: VII-B">
+                    </div>
+                    <div class="field-group">
+                        <label for="siswa-absen">No. Absen:</label>
+                        <input type="text" id="siswa-absen" placeholder="Contoh: 14">
+                    </div>
+                    <div class="progress-badge">
+                        Terjawab: <span id="quiz-progress-lbl" class="mono">0 / 10</span>
+                    </div>
+                </div>
+
+                <!-- Navigasi Nomor Soal & Acak Urutan -->
+                <div class="q-jump-bar" id="q-jump-bar"></div>
+
+                <!-- Banner Hasil Evaluasi -->
+                <div class="result-banner" id="result-banner">
+                    <div>
+                        <span class="meta-pill">Hasil Evaluasi IPA Kelas VII • Penyusun: Ibu Iin Indriyati</span>
+                        <h2 style="color: #ffffff; margin-top: 0.35rem;" id="result-predikat">Predikat: Sangat Baik</h2>
+                        <p style="font-size: 0.9rem; color: #e0e7ff;" id="result-student">Siswa: -</p>
+                        <p style="font-size: 0.86rem; color: #99f6e4; margin-top: 0.3rem;" id="result-stats">
+                            Jawaban Benar: 0 | Jawaban Salah: 0
+                        </p>
+                    </div>
+                    <div class="score-card">
+                        <span style="font-size: 0.72rem; font-weight: 800; color: #64748b; text-transform: uppercase;">Nilai Akhir</span>
+                        <span class="big-score" id="result-score">100</span>
+                        <span style="font-size: 0.75rem; font-weight: 700; color: #475569;">Skala 0 &ndash; 100</span>
+                    </div>
+                </div>
+
+                <!-- Daftar 10 Soal -->
+                <div id="quiz-list-container"></div>
+
+                <div class="warn-banner" id="quiz-warn"></div>
+
+                <!-- Tombol Aksi Evaluasi -->
+                <div class="quiz-footer-btns">
+                    <button class="btn-reset-eval" onclick="resetQuiz(false)">🔄 Ulangi Latihan</button>
+                    <button class="btn-submit-eval" id="btn-submit-eval" onclick="gradeQuiz()">🎯 Periksa Jawaban &amp; Hitung Skor</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================================================================
+         FOOTER RESMI
+         ========================================================================= -->
+    <footer>
+        <div class="container">
+            <p><strong>Bahan Ajar IPA Interaktif — Zat dan Perubahannya (IPA SMP Kelas VII • Fase D • Kurikulum Merdeka)</strong> • Disusun oleh: <strong>Ibu Iin Indriyati</strong></p>
+        </div>
+    </footer>
+
+    <!-- =========================================================================
+         JAVASCRIPT LOGIKA INTERAKTIF, LAB VIRTUAL & EVALUASI OTOMATIS
+         ========================================================================= -->
+    <script>
+        // =========================================================================
+        // 1. NAVIGASI 4 TAB UTAMA
+        // =========================================================================
+        function switchTab(idx) {
+            for (let i = 1; i <= 4; i++) {
+                document.getElementById(`panel-${i}`).classList.remove('active');
+                document.getElementById(`tab-btn-${i}`).classList.remove('active');
+            }
+            document.getElementById(`panel-${idx}`).classList.add('active');
+            document.getElementById(`tab-btn-${idx}`).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // =========================================================================
+        // 2. TAB 1 - 5 KARTU KONSEP KLIK-BUKA (ACCORDION)
+        // =========================================================================
+        const accordionTopics = [
+            {
+                num: 1,
+                title: "Wujud Zat dan Model Partikel",
+                subtitle: "Padat, Cair, Gas: Susunan Partikel, Gaya Tarik, Gerak Partikel, Bentuk, dan Volume",
+                tag: "Model Partikel Materi",
+                html: `
+                    <p style="font-size: 0.88rem; margin-bottom: 0.75rem;">
+                        <strong>Materi (Zat)</strong> adalah segala sesuatu yang menempati ruang (memiliki volume) dan memiliki massa. Setiap zat tersusun atas partikel-partikel sangat kecil yang terus bergerak. Perbedaan susunan, jarak, dan gaya tarik antarpartikel menentukan tiga wujud utama zat:
+                    </p>
+                    <div class="grid-3">
+                        <div class="info-panel-light" style="border-color: #93c5fd; background: #eff6ff;">
+                            <strong style="color: #1d4ed8; display: block; margin-bottom: 0.3rem;">🧊 1. Zat Padat (Solid)</strong>
+                            <ul>
+                                <li><strong>Susunan Partikel:</strong> Sangat rapat, teratur, dan tersusun rapi dalam pola tetap.</li>
+                                <li><strong>Gaya Tarik:</strong> Sangat kuat sehingga partikel terkunci pada posisinya.</li>
+                                <li><strong>Gerak Partikel:</strong> Hanya bergetar di tempatnya.</li>
+                                <li><strong>Bentuk &amp; Volume:</strong> Bentuk tetap dan volume tetap.</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-light" style="border-color: var(--teal-border); background: var(--teal-light);">
+                            <strong style="color: var(--teal-dark); display: block; margin-bottom: 0.3rem;">💧 2. Zat Cair (Liquid)</strong>
+                            <ul>
+                                <li><strong>Susunan Partikel:</strong> Agak renggang, tidak teratur, masih saling bersentuhan.</li>
+                                <li><strong>Gaya Tarik:</strong> Cukup kuat (lebih lemah dari zat padat).</li>
+                                <li><strong>Gerak Partikel:</strong> Bergerak bebas terbatas, saling bergeser dan mengalir.</li>
+                                <li><strong>Bentuk &amp; Volume:</strong> Bentuk mengikuti wadah, volume tetap.</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-light" style="border-color: var(--amber-border); background: var(--amber-light);">
+                            <strong style="color: var(--amber-dark); display: block; margin-bottom: 0.3rem;">💨 3. Zat Gas (Gas)</strong>
+                            <ul>
+                                <li><strong>Susunan Partikel:</strong> Sangat berjauhan, sangat renggang, dan acak.</li>
+                                <li><strong>Gaya Tarik:</strong> Sangat lemah (hampir dapat diabaikan).</li>
+                                <li><strong>Gerak Partikel:</strong> Bergerak sangat cepat, acak, dan menumbuk dinding wadah.</li>
+                                <li><strong>Bentuk &amp; Volume:</strong> Bentuk dan volume berubah memenuhi ruang.</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                num: 2,
+                title: "Perubahan Wujud Zat & Kalor",
+                subtitle: "6 Perubahan Wujud (Menyerap vs Melepaskan Kalor), Titik Leleh, dan Titik Didih",
+                tag: "Kalor & Perubahan Wujud",
+                html: `
+                    <div class="grid-2" style="margin-bottom: 0.85rem;">
+                        <div class="info-panel-light" style="border-color: #fca5a5; background: #fef2f2;">
+                            <strong style="color: #b91c1c; display: block; margin-bottom: 0.35rem;">🔥 Perubahan Wujud yang MENYERAP KALOR (Membutuhkan Panas):</strong>
+                            <ul>
+                                <li><strong>Mencair (Melebur):</strong> Padat &rarr; Cair (contoh: es batu mencair, mentega dipanaskan).</li>
+                                <li><strong>Menguap:</strong> Cair &rarr; Gas (contoh: air mendidih menjadi uap, bensin dibiarkan terbuka, pakaian basah menjemur).</li>
+                                <li><strong>Menyublim:</strong> Padat &rarr; Gas tanpa melalui cair (contoh: kapur barus/kamper mengecil di lemari, es kering/dry ice berasap).</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-light" style="border-color: #93c5fd; background: #eff6ff;">
+                            <strong style="color: #1d4ed8; display: block; margin-bottom: 0.35rem;">❄️ Perubahan Wujud yang MELEPASKAN KALOR (Pendinginan):</strong>
+                            <ul>
+                                <li><strong>Membeku:</strong> Cair &rarr; Padat (contoh: air membeku di freezer, cairan lilin mengeras kembali).</li>
+                                <li><strong>Mengembun (Kondensasi):</strong> Gas &rarr; Cair (contoh: titik-titik air di luar gelas berisi es, embun pagi di daun).</li>
+                                <li><strong>Mengkristal (Deposisi):</strong> Gas &rarr; Padat (contoh: terbentuknya salju dari uap air di awan dingin, jelaga hitam di knalpot).</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="info-panel-dark">
+                        <div class="panel-head">Konsep Titik Leleh dan Titik Didih Zat:</div>
+                        <ul>
+                            <li><strong>Titik Leleh (Titik Beku):</strong> Suhu tetap ketika zat padat berubah menjadi zat cair (atau sebaliknya). Untuk air murni pada tekanan 1 atm, <strong>titik leleh = 0&deg;C</strong>.</li>
+                            <li><strong>Titik Didih:</strong> Suhu tetap ketika zat cair berubah menjadi gas di seluruh bagian cairan. Untuk air murni pada tekanan 1 atm, <strong>titik didih = 100&deg;C</strong>.</li>
+                            <li><strong>Catatan Penting Grafik Pemanasan:</strong> Selama proses mencair (0&deg;C) dan mendidih (100&deg;C), <strong>suhu zat tidak naik (mendatar)</strong> karena kalor yang diserap digunakan seluruhnya untuk memutus ikatan antarpartikel!</li>
+                        </ul>
+                    </div>
+                `
+            },
+            {
+                num: 3,
+                title: "Perubahan Fisika dan Perubahan Kimia",
+                subtitle: "Perbedaan Mendasar, 4 Tanda Reaksi Kimia, dan Contoh Peristiwa Sehari-hari",
+                tag: "Fisika vs Kimia",
+                html: `
+                    <div class="grid-2">
+                        <div class="info-panel-light">
+                            <strong style="color: var(--sci-primary); display: block; margin-bottom: 0.35rem;">1. Perubahan Fisika (Tidak Menghasilkan Zat Baru):</strong>
+                            <ul>
+                                <li><strong>Sifat Utama:</strong> Hanya mengubah bentuk, ukuran, atau wujud zat; susunan molekul zat tetap sama dan umumnya bersifat <em>reversibel</em> (dapat kembali ke bentuk semula).</li>
+                                <li><strong>Contoh Sehari-hari:</strong>
+                                    <br>&bull; Semua perubahan wujud (es mencair, air menguap, lilin meleleh).
+                                    <br>&bull; Perubahan bentuk/ukuran (kayu dipotong menjadi kursi, beras ditumbuk menjadi tepung, kertas digunting).
+                                    <br>&bull; Pelarutan (gula atau garam dilarutkan dalam air).
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-dark">
+                            <div class="panel-head">2. Perubahan Kimia (Menghasilkan Zat Baru):</div>
+                            <ul>
+                                <li><strong>Sifat Utama:</strong> Menghasilkan zat baru dengan sifat yang berbeda dari zat asalnya dan sukar kembali ke bentuk semula (<em>ireversibel</em>).</li>
+                                <li><strong>4 Tanda Terjadinya Reaksi Kimia:</strong>
+                                    <br>1. <strong>Perubahan Warna:</strong> Besi berkarat kemerahan, buah apel membusuk kecokelatan.
+                                    <br>2. <strong>Pembentukan Gas:</strong> Soda kue dicampur cuka menghasilkan gelembung gas CO<sub>2</sub>.
+                                    <br>3. <strong>Pembentukan Endapan:</strong> Air kapur jernih ditiup napas menjadi keruh berendapan putih CaCO<sub>3</sub>.
+                                    <br>4. <strong>Perubahan Suhu / Cahaya:</strong> Kayu/kertas dibakar menghasilkan panas, cahaya, dan abu; fermentasi singkong menjadi tape terasa hangat.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                num: 4,
+                title: "Kerapatan / Massa Jenis Zat",
+                subtitle: "Rumus ρ = m / V, Satuan SI kg/m³ & g/cm³, serta Prinsip Mengapung, Melayang, dan Tenggelam",
+                tag: "Massa Jenis (ρ = m/V)",
+                html: `
+                    <div class="grid-2">
+                        <div class="info-panel-dark">
+                            <div class="panel-head">Rumus &amp; Satuan Massa Jenis (&rho;):</div>
+                            <ul>
+                                <li><strong>Massa Jenis (&rho; dibaca <em>rho</em>):</strong> Ukuran kerapatan massa suatu benda per satuan volumenya.</li>
+                                <li><strong>Rumus Utama:</strong> <code class="mono" style="color: #fef08a; font-size: 0.95rem;">&rho; = m / V</code> &nbsp;|&nbsp; <code class="mono">m = &rho; &times; V</code> &nbsp;|&nbsp; <code class="mono">V = m / &rho;</code></li>
+                                <li><strong>Satuan Internasional (SI):</strong> <code class="mono">kg/m<sup>3</sup></code> (kilogram per meter kubik).</li>
+                                <li><strong>Satuan CGS (Praktikum Lab):</strong> <code class="mono">g/cm<sup>3</sup></code> (gram per sentimeter kubik).</li>
+                                <li><strong>Konversi Penting:</strong> <code class="mono" style="color: #5eead4;">1 g/cm<sup>3</sup> = 1.000 kg/m<sup>3</sup></code> (contoh: massa jenis air = <code class="mono">1 g/cm<sup>3</sup> = 1.000 kg/m<sup>3</sup></code>).</li>
+                            </ul>
+                        </div>
+                        <div class="info-panel-light">
+                            <strong style="color: var(--sci-primary); display: block; margin-bottom: 0.35rem;">Prinsip Mengapung, Melayang, dan Tenggelam:</strong>
+                            <ul>
+                                <li><strong>1. Mengapung (<code class="mono">&rho;<sub>benda</sub> &lt; &rho;<sub>cairan</sub></code>):</strong> Benda berada di permukaan sebagian muncul di atas cairan. Contoh: es batu (<code class="mono">0,92 g/cm<sup>3</sup></code>) dan kayu (<code class="mono">0,70 g/cm<sup>3</sup></code>) mengapung di air (<code class="mono">1,00 g/cm<sup>3</sup></code>).</li>
+                                <li><strong>2. Melayang (<code class="mono">&rho;<sub>benda</sub> = &rho;<sub>cairan</sub></code>):</strong> Benda berada di tengah-tengah zat cair (tidak menyentuh dasar maupun muncul ke permukaan). Contoh: telur melayang di larutan garam yang massa jenisnya sama dengan telur.</li>
+                                <li><strong>3. Tenggelam (<code class="mono">&rho;<sub>benda</sub> &gt; &rho;<sub>cairan</sub></code>):</strong> Benda jatuh hingga menyentuh dasar wadah. Contoh: besi (<code class="mono">7,87 g/cm<sup>3</sup></code>) dan aluminium (<code class="mono">2,70 g/cm<sup>3</sup></code>) tenggelam di air.</li>
+                            </ul>
+                        </div>
+                    </div>
+                `
+            },
+            {
+                num: 5,
+                title: "Unsur, Senyawa, dan Campuran",
+                subtitle: "Klasifikasi Materi & 4 Metode Pemisahan Campuran Sederhana",
+                tag: "Klasifikasi Materi",
+                html: `
+                    <div class="grid-3" style="margin-bottom: 0.85rem;">
+                        <div class="info-panel-light">
+                            <strong style="color: var(--sci-primary); display: block; margin-bottom: 0.25rem;">1. Unsur (Zat Tunggal Paling Sederhana)</strong>
+                            <p>Zat tunggal yang tidak dapat diuraikan lagi menjadi zat lain secara kimia biasa. Terbagi atas <strong>unsur logam</strong> (besi Fe, emas Au, tembaga Cu) dan <strong>nonlogam</strong> (oksigen O, karbon C, hidrogen H).</p>
+                        </div>
+                        <div class="info-panel-light" style="background: var(--teal-light); border-color: var(--teal-border);">
+                            <strong style="color: var(--teal-dark); display: block; margin-bottom: 0.25rem;">2. Senyawa (Gabungan Unsur Secara Kimia)</strong>
+                            <p>Zat tunggal yang tersusun atas dua unsur atau lebih melalui reaksi kimia dengan <strong>perbandingan massa tetap</strong> dan sifat berbeda dari unsur penyusunnya. Contoh: air (H<sub>2</sub>O), garam dapur (NaCl), gula (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>).</p>
+                        </div>
+                        <div class="info-panel-light" style="background: var(--amber-light); border-color: var(--amber-border);">
+                            <strong style="color: var(--amber-dark); display: block; margin-bottom: 0.25rem;">3. Campuran (Gabungan Fisika Tanpa Reaksi)</strong>
+                            <p>Gabungan dua zat atau lebih tanpa perbandingan tetap. Terbagi menjadi <strong>campuran homogen/larutan</strong> (tercampur merata: larutan gula, udara) dan <strong>campuran heterogen</strong> (masih terlihat batasnya: air + pasir, air + minyak).</p>
+                        </div>
+                    </div>
+                    <div class="info-panel-dark">
+                        <div class="panel-head">Empat Metode Pemisahan Campuran Sederhana:</div>
+                        <ul>
+                            <li><strong>1. Filtrasi (Penyaringan):</strong> Memisahkan zat padat tidak larut dari cairannya berdasarkan perbedaan ukuran partikel menggunakan kertas saring (contoh: menyaring air keruh berpasir, menyaring santan).</li>
+                            <li><strong>2. Distilasi (Penyulingan):</strong> Memisahkan campuran zat cair berdasarkan <strong>perbedaan titik didih</strong> melalui penguapan dan pengembunan (contoh: memperoleh air murni/akuades dari air laut, pengolahan minyak bumi).</li>
+                            <li><strong>3. Kristalisasi (Pengkristalan):</strong> Memisahkan zat padat terlarut dari larutannya dengan cara menguapkan pelarutnya hingga terbentuk kristal (contoh: pembuatan garam dapur dari air laut oleh petani garam).</li>
+                            <li><strong>4. Kromatografi:</strong> Memisahkan komponen zat warna berdasarkan <strong>perbedaan kecepatan merambat</strong> partikel pada medium diam seperti kertas saring (contoh: memisahkan pigmen warna pada tinta spidol).</li>
+                        </ul>
+                    </div>
+                `
+            }
+        ];
+
+        function renderAccordion() {
+            const container = document.getElementById('accordion-container');
+            container.innerHTML = accordionTopics.map((item, idx) => `
+                <div class="acc-item ${idx === 0 ? 'open' : ''}" id="acc-item-${idx}">
+                    <button class="acc-header" onclick="toggleAccItem(${idx})">
+                        <div class="acc-title-wrap">
+                            <span class="acc-badge">${item.num}</span>
+                            <div>
+                                <h3 style="margin-bottom: 0.1rem;">${item.title}</h3>
+                                <span style="font-size: 0.81rem; color: var(--text-muted);">${item.subtitle}</span>
+                            </div>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 0.65rem;">
+                            <span class="acc-tag">${item.tag}</span>
+                            <span id="acc-arrow-${idx}" style="font-weight: 800; color: var(--sci-primary);">${idx === 0 ? '▲' : '▼'}</span>
+                        </div>
+                    </button>
+                    <div class="acc-body">
+                        ${item.html}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleAccItem(idx) {
+            const item = document.getElementById(`acc-item-${idx}`);
+            const arrow = document.getElementById(`acc-arrow-${idx}`);
+            item.classList.toggle('open');
+            arrow.textContent = item.classList.contains('open') ? '▲' : '▼';
+        }
+
+        let allAccOpen = false;
+        function toggleAllAcc() {
+            allAccOpen = !allAccOpen;
+            document.getElementById('btn-toggle-all-acc').textContent = allAccOpen ? 'Tutup Semua Kartu Materi' : 'Buka Semua Kartu Materi';
+            accordionTopics.forEach((_, idx) => {
+                const item = document.getElementById(`acc-item-${idx}`);
+                const arrow = document.getElementById(`acc-arrow-${idx}`);
+                item.classList.toggle('open', allAccOpen);
+                arrow.textContent = allAccOpen ? '▲' : '▼';
+            });
+        }
+
+        // =========================================================================
+        // 3. TAB 2 - SIMULATOR 1: ANIMASI PARTIKEL & PERUBAHAN WUJUD ZAT
+        // =========================================================================
+        const substancesConfig = {
+            water: {
+                name: "Air (H₂O)",
+                melt: 0,
+                boil: 100,
+                minT: -20,
+                maxT: 120,
+                initT: 25,
+                colorSolid: "#38bdf8",
+                colorLiquid: "#2dd4bf",
+                colorGas: "#f472b6",
+                presets: [-15, 0, 25, 100, 115]
+            },
+            alcohol: {
+                name: "Alkohol Etanol (C₂H₅OH)",
+                melt: -114,
+                boil: 78,
+                minT: -130,
+                maxT: 105,
+                initT: 25,
+                colorSolid: "#a5b4fc",
+                colorLiquid: "#34d399",
+                colorGas: "#fbbf24",
+                presets: [-125, -114, 25, 78, 95]
+            },
+            iron: {
+                name: "Logam Besi (Fe)",
+                melt: 1538,
+                boil: 2862,
+                minT: 25,
+                maxT: 3000,
+                initT: 25,
+                colorSolid: "#94a3b8",
+                colorLiquid: "#fb923c",
+                colorGas: "#f87171",
+                presets: [25, 1000, 1538, 2000, 2950]
+            }
+        };
+
+        let activeSubKey = 'water';
+        let currentTemp = 25;
+        let prevTemp = 25;
+        let prevPhase = 'liquid';
+        let particles = [];
+
+        function initParticles() {
+            particles = [];
+            const cols = 10;
+            const rows = 5;
+            for (let r = 0; r < rows; r++) {
+                for (let c = 0; c < cols; c++) {
+                    particles.push({
+                        homeX: 165 + c * 23,
+                        homeY: 95 + r * 23,
+                        x: 165 + c * 23,
+                        y: 95 + r * 23,
+                        vx: (Math.random() - 0.5) * 2.5,
+                        vy: (Math.random() - 0.5) * 2.5,
+                        phaseOffset: Math.random() * Math.PI * 2
+                    });
+                }
+            }
+        }
+
+        function selectSubstance(key) {
+            activeSubKey = key;
+            ['water', 'alcohol', 'iron'].forEach(k => {
+                document.getElementById(`sub-btn-${k}`).classList.toggle('active', k === key);
+            });
+
+            const cfg = substancesConfig[key];
+            const slider = document.getElementById('temp-slider');
+            slider.min = cfg.minT;
+            slider.max = cfg.maxT;
+            slider.value = cfg.initT;
+
+            currentTemp = cfg.initT;
+            prevTemp = cfg.initT;
+            prevPhase = getPhaseFromTemp(cfg, currentTemp);
+
+            const presetBox = document.getElementById('temp-presets');
+            presetBox.innerHTML = cfg.presets.map(t =>
+                `<button class="mini-chip" onclick="setTempPreset(${t})">${t}&deg;C</button>`
+            ).join('');
+
+            document.getElementById('stat-process').textContent = "Belum terjadi perubahan wujud (geser slider suhu)";
+            updateParticleUI();
+        }
+
+        function setTempPreset(val) {
+            const slider = document.getElementById('temp-slider');
+            slider.value = val;
+            onTempSliderChange(val);
+        }
+
+        function getPhaseFromTemp(cfg, t) {
+            if (t < cfg.melt) return 'solid';
+            if (t < cfg.boil) return 'liquid';
+            return 'gas';
+        }
+
+        function onTempSliderChange(valStr) {
+            const newT = parseFloat(valStr);
+            const cfg = substancesConfig[activeSubKey];
+            const newPhase = getPhaseFromTemp(cfg, newT);
+
+            // Deteksi aliran kalor
+            if (newT > prevTemp) {
+                document.getElementById('stat-heat').textContent = "🔥 Menyerap Kalor (Dipanaskan)";
+                document.getElementById('stat-heat').style.color = "#dc2626";
+            } else if (newT < prevTemp) {
+                document.getElementById('stat-heat').textContent = "❄️ Melepaskan Kalor (Didinginkan)";
+                document.getElementById('stat-heat').style.color = "#2563eb";
+            }
+
+            // Deteksi transisi perubahan wujud
+            if (newPhase !== prevPhase) {
+                let procText = "";
+                if (prevPhase === 'solid' && newPhase === 'liquid') procText = "MENCAIR / MELEBUR (Padat → Cair • Menyerap Kalor)";
+                else if (prevPhase === 'liquid' && newPhase === 'gas') procText = "MENGUAP / MENDIDIH (Cair → Gas • Menyerap Kalor)";
+                else if (prevPhase === 'solid' && newPhase === 'gas') procText = "MENYUBLIM (Padat → Gas • Menyerap Kalor)";
+                else if (prevPhase === 'gas' && newPhase === 'liquid') procText = "MENGEMBUN (Gas → Cair • Melepaskan Kalor)";
+                else if (prevPhase === 'liquid' && newPhase === 'solid') procText = "MEMBEKU (Cair → Padat • Melepaskan Kalor)";
+                else if (prevPhase === 'gas' && newPhase === 'solid') procText = "MENGKRISTAL / DEPOSISI (Gas → Padat • Melepaskan Kalor)";
+                document.getElementById('stat-process').textContent = procText;
+            } else if (newT === cfg.melt) {
+                document.getElementById('stat-process').textContent = `Tepat pada Titik Leleh (${cfg.melt}°C): Zat sedang Mencair / Membeku`;
+            } else if (newT === cfg.boil) {
+                document.getElementById('stat-process').textContent = `Tepat pada Titik Didih (${cfg.boil}°C): Zat sedang Mendidih / Mengembun`;
+            }
+
+            prevTemp = newT;
+            prevPhase = newPhase;
+            currentTemp = newT;
+            updateParticleUI();
+        }
+
+        function updateParticleUI() {
+            const cfg = substancesConfig[activeSubKey];
+            const phase = getPhaseFromTemp(cfg, currentTemp);
+
+            document.getElementById('part-stage-title').textContent = `Wadah Pengamatan Mikroskopis: ${cfg.name}`;
+            document.getElementById('part-temp-badge').textContent = `Suhu: ${currentTemp} °C`;
+            document.getElementById('slider-temp-lbl').textContent = `${currentTemp} °C`;
+
+            const phaseEl = document.getElementById('stat-phase');
+            const noteEl = document.getElementById('part-behavior-note');
+
+            if (phase === 'solid') {
+                phaseEl.textContent = "Zat Padat (Solid)";
+                phaseEl.style.color = "#0284c7";
+                noteEl.innerHTML = `<strong>Wujud Padat (&lt; ${cfg.melt}&deg;C):</strong> Partikel tersusun sangat rapat dan teratur dalam kisi tetap. Gaya tarik antarpartikel sangat kuat sehingga partikel hanya bergetar di tempatnya.`;
+            } else if (phase === 'liquid') {
+                phaseEl.textContent = "Zat Cair (Liquid)";
+                phaseEl.style.color = "#0d9488";
+                noteEl.innerHTML = `<strong>Wujud Cair (${cfg.melt}&deg;C s.d. &lt; ${cfg.boil}&deg;C):</strong> Jarak antarpartikel agak renggang, susunannya tidak teratur, dan partikel bergerak bebas saling bergeser mengikuti dasar wadah.`;
+            } else {
+                phaseEl.textContent = "Zat Gas (Gas)";
+                phaseEl.style.color = "#e11d48";
+                noteEl.innerHTML = `<strong>Wujud Gas (&ge; ${cfg.boil}&deg;C):</strong> Gaya tarik antarpartikel sangat lemah; partikel berjauhan dan bergerak sangat cepat secara acak memenuhi seluruh ruang wadah.`;
+            }
+        }
+
+        function animateParticlesLoop(timestamp) {
+            const canvas = document.getElementById('particle-canvas');
+            if (canvas) {
+                const ctx = canvas.getContext('2d');
+                const w = canvas.width;
+                const h = canvas.height;
+                ctx.clearRect(0, 0, w, h);
+
+                const cfg = substancesConfig[activeSubKey];
+                const phase = getPhaseFromTemp(cfg, currentTemp);
+
+                // Gambar bingkai wadah laboratorium
+                const boxX = 110;
+                const boxY = 20;
+                const boxW = 320;
+                const boxH = 192;
+
+                ctx.strokeStyle = "#64748b";
+                ctx.lineWidth = 3;
+                ctx.strokeRect(boxX, boxY, boxW, boxH);
+
+                // Label indikator titik leleh & titik didih di sisi kiri/kanan kanvas
+                ctx.fillStyle = "#94a3b8";
+                ctx.font = "bold 11px monospace";
+                ctx.fillText(`Titik Leleh:`, 14, 52);
+                ctx.fillStyle = "#38bdf8";
+                ctx.fillText(`${cfg.melt} °C`, 14, 68);
+
+                ctx.fillStyle = "#94a3b8";
+                ctx.fillText(`Titik Didih:`, 14, 112);
+                ctx.fillStyle = "#f472b6";
+                ctx.fillText(`${cfg.boil} °C`, 14, 128);
+
+                const tSec = timestamp * 0.005;
+
+                particles.forEach((p, idx) => {
+                    let drawX = p.x;
+                    let drawY = p.y;
+                    let color = cfg.colorSolid;
+
+                    if (phase === 'solid') {
+                        // Bergetar rapat pada posisi kisi tetap (homeX, homeY)
+                        const vibAmp = Math.max(0.8, ((currentTemp - cfg.minT) / Math.max(1, cfg.melt - cfg.minT)) * 2.2);
+                        drawX = p.homeX + Math.sin(tSec * 4 + p.phaseOffset) * vibAmp;
+                        drawY = p.homeY + Math.cos(tSec * 4.3 + idx) * vibAmp;
+                        p.x = drawX;
+                        p.y = drawY;
+                        color = cfg.colorSolid;
+                    } else if (phase === 'liquid') {
+                        // Bergerak bebas terbatas di bagian bawah wadah (y antara 105 dan 202)
+                        const speedFactor = 1.2 + ((currentTemp - cfg.melt) / Math.max(1, cfg.boil - cfg.melt)) * 1.8;
+                        p.x += p.vx * speedFactor * 0.55;
+                        p.y += p.vy * speedFactor * 0.55;
+
+                        if (p.x < boxX + 12) { p.x = boxX + 12; p.vx *= -1; }
+                        if (p.x > boxX + boxW - 12) { p.x = boxX + boxW - 12; p.vx *= -1; }
+                        if (p.y < 102) { p.y = 102; p.vy = Math.abs(p.vy); }
+                        if (p.y > boxY + boxH - 12) { p.y = boxY + boxH - 12; p.vy = -Math.abs(p.vy); }
+
+                        drawX = p.x;
+                        drawY = p.y;
+                        color = cfg.colorLiquid;
+                    } else {
+                        // Gas: bergerak sangat cepat acak memenuhi seluruh kotak
+                        const gasSpeed = 3.2 + Math.min(2.5, (currentTemp - cfg.boil) * 0.04);
+                        p.x += p.vx * gasSpeed * 0.75;
+                        p.y += p.vy * gasSpeed * 0.75;
+
+                        if (p.x < boxX + 10) { p.x = boxX + 10; p.vx = Math.abs(p.vx); }
+                        if (p.x > boxX + boxW - 10) { p.x = boxX + boxW - 10; p.vx = -Math.abs(p.vx); }
+                        if (p.y < boxY + 10) { p.y = boxY + 10; p.vy = Math.abs(p.vy); }
+                        if (p.y > boxY + boxH - 10) { p.y = boxY + boxH - 10; p.vy = -Math.abs(p.vy); }
+
+                        drawX = p.x;
+                        drawY = p.y;
+                        color = cfg.colorGas;
+                    }
+
+                    ctx.beginPath();
+                    ctx.arc(drawX, drawY, 7.5, 0, Math.PI * 2);
+                    ctx.fillStyle = color;
+                    ctx.fill();
+                    ctx.strokeStyle = "#0f172a";
+                    ctx.lineWidth = 1.2;
+                    ctx.stroke();
+                });
+            }
+            requestAnimationFrame(animateParticlesLoop);
+        }
+
+        // =========================================================================
+        // 4. TAB 2 - SIMULATOR 2: LABORATORIUM VIRTUAL MASSA JENIS
+        // =========================================================================
+        const densityPresets = {
+            ice: { label: "Es Batu", m: 46, v: 50, color: "#bae6fd", stroke: "#0284c7" },
+            wood: { label: "Kayu Jati", m: 35, v: 50, color: "#d97706", stroke: "#78350f" },
+            alu: { label: "Aluminium", m: 135, v: 50, color: "#cbd5e1", stroke: "#475569" },
+            iron: { label: "Logam Besi", m: 393.5, v: 50, color: "#64748b", stroke: "#1e293b" },
+            oil_drop: { label: "Tetesan Minyak", m: 40, v: 50, color: "#fde047", stroke: "#ca8a04" }
+        };
+
+        function onDensityPresetChange() {
+            const key = document.getElementById('sel-dens-obj').value;
+            if (key !== 'custom' && densityPresets[key]) {
+                document.getElementById('in-dens-m').value = densityPresets[key].m;
+                document.getElementById('in-dens-v').value = densityPresets[key].v;
+            }
+            updateDensityLab();
+        }
+
+        function updateDensityLab() {
+            const key = document.getElementById('sel-dens-obj').value;
+            const objName = key === 'custom' ? 'Benda Kustom' : densityPresets[key].label;
+            const objColor = key === 'custom' ? '#5eead4' : densityPresets[key].color;
+            const objStroke = key === 'custom' ? '#0f766e' : densityPresets[key].stroke;
+
+            let m = parseFloat(document.getElementById('in-dens-m').value);
+            let v = parseFloat(document.getElementById('in-dens-v').value);
+            if (isNaN(m) || m <= 0) m = 1;
+            if (isNaN(v) || v <= 0) v = 1;
+
+            const rhoObj = m / v; // g/cm³
+            const rhoObjSI = rhoObj * 1000; // kg/m³
+
+            const liqSelect = document.getElementById('sel-dens-liq');
+            const rhoLiq = parseFloat(liqSelect.value);
+            const selectedOpt = liqSelect.options[liqSelect.selectedIndex];
+            const liqName = selectedOpt.getAttribute('data-name');
+            const liqColor = selectedOpt.getAttribute('data-color');
+
+            document.getElementById('out-rho-cgs').textContent = `${rhoObj.toFixed(2).replace('.', ',')} g/cm³`;
+            document.getElementById('out-rho-si').textContent = `${Math.round(rhoObjSI).toLocaleString('id-ID')} kg/m³`;
+            document.getElementById('dens-stage-title').textContent = `Uji Gelas Ukur: ${objName} dalam ${liqName}`;
+
+            // Tentukan keadaan mengapung, melayang, atau tenggelam
+            const diff = rhoObj - rhoLiq;
+            let stateText = "";
+            let reasonText = "";
+            let objTopY = 0;
+
+            const liqSurfaceY = 85;
+            const cylBottomY = 215;
+            const boxSize = 42;
+
+            if (Math.abs(diff) <= 0.015) {
+                stateText = "MELAYANG";
+                reasonText = `Analisis: Massa jenis ${objName} (${rhoObj.toFixed(2).replace('.', ',')} g/cm³) SAMA DENGAN massa jenis ${liqName} (${rhoLiq.toFixed(2).replace('.', ',')} g/cm³) sehingga benda melayang di tengah cairan.`;
+                objTopY = 132;
+            } else if (diff < 0) {
+                stateText = "MENGAPUNG";
+                const subRatio = Math.max(0.2, Math.min(0.92, rhoObj / rhoLiq));
+                objTopY = liqSurfaceY - (1 - subRatio) * boxSize;
+                reasonText = `Analisis: Massa jenis ${objName} (${rhoObj.toFixed(2).replace('.', ',')} g/cm³) LEBIH KECIL daripada massa jenis ${liqName} (${rhoLiq.toFixed(2).replace('.', ',')} g/cm³) sehingga benda mengapung di permukaan.`;
+            } else {
+                stateText = "TENGGELAM";
+                objTopY = cylBottomY - boxSize - 2;
+                reasonText = `Analisis: Massa jenis ${objName} (${rhoObj.toFixed(2).replace('.', ',')} g/cm³) LEBIH BESAR daripada massa jenis ${liqName} (${rhoLiq.toFixed(2).replace('.', ',')} g/cm³) sehingga benda tenggelam ke dasar wadah.`;
+            }
+
+            document.getElementById('dens-state-pill').textContent = `Status: ${stateText}`;
+            document.getElementById('dens-reason-bar').textContent = reasonText;
+
+            // Render visual gelas ukur & posisi benda
+            const cylX = 140;
+            const cylW = 130;
+            const cylTopY = 30;
+            const objX = cylX + (cylW - boxSize) / 2;
+
+            document.getElementById('density-svg').innerHTML = `
+                <!-- Cairan di dalam gelas ukur -->
+                <rect x="${cylX + 2}" y="${liqSurfaceY}" width="${cylW - 4}" height="${cylBottomY - liqSurfaceY}" fill="${liqColor}" />
+                <line x1="${cylX + 2}" y1="${liqSurfaceY}" x2="${cylX + cylW - 2}" y2="${liqSurfaceY}" stroke="#5eead4" stroke-width="2" />
+
+                <!-- Benda Uji -->
+                <rect x="${objX}" y="${objTopY}" width="${boxSize}" height="${boxSize}" rx="7" fill="${objColor}" stroke="${objStroke}" stroke-width="2.5" />
+                <text x="${objX + boxSize / 2}" y="${objTopY + boxSize / 2 + 4}" text-anchor="middle" fill="#0f172a" font-size="10.5" font-weight="bold" font-family="monospace">${rhoObj.toFixed(2).replace('.', ',')}</text>
+
+                <!-- Dinding Tabung Gelas Ukur -->
+                <rect x="${cylX}" y="${cylTopY}" width="${cylW}" height="${cylBottomY - cylTopY}" rx="6" fill="none" stroke="#94a3b8" stroke-width="2.8" />
+                <rect x="${cylX - 20}" y="${cylBottomY}" width="${cylW + 40}" height="11" rx="5" fill="#64748b" />
+
+                <!-- Panel Info Samping Kanan -->
+                <rect x="305" y="42" width="210" height="168" rx="14" fill="#1e293b" stroke="#475569" stroke-width="1.5" />
+                <text x="320" y="68" fill="#5eead4" font-size="11" font-weight="bold">Perbandingan Kerapatan:</text>
+                <text x="320" y="94" fill="#f8fafc" font-size="10.5">• &rho; Benda  = ${rhoObj.toFixed(2).replace('.', ',')} g/cm³</text>
+                <text x="320" y="116" fill="#fef08a" font-size="10.5">• &rho; Cairan = ${rhoLiq.toFixed(2).replace('.', ',')} g/cm³</text>
+                <line x1="320" y1="130" x2="498" y2="130" stroke="#475569" stroke-width="1" />
+                <text x="320" y="154" fill="#93c5fd" font-size="10.5" font-weight="bold">Kesimpulan Posisi:</text>
+                <text x="320" y="178" fill="#34d399" font-size="13" font-weight="bold" font-family="monospace">${stateText}</text>
+            `;
+        }
+
+        // =========================================================================
+        // 5. TAB 2 - SIMULATOR 3: KLASIFIKASI CEPAT FISIKA VS KIMIA
+        // =========================================================================
+        const sortEventsData = [
+            {
+                id: 0,
+                title: "1. Es batu yang dibiarkan di ruang terbuka mencair menjadi air",
+                type: "fisika",
+                exp: "Benar! Perubahan Fisika karena hanya berubah wujud dari padat ke cair; susunan molekul H₂O tetap sama dan dapat dibekukan kembali."
+            },
+            {
+                id: 1,
+                title: "2. Paku besi yang dibiarkan di tempat lembap berkarat",
+                type: "kimia",
+                exp: "Benar! Perubahan Kimia karena besi bereaksi dengan oksigen dan air membentuk zat baru berupa karat besi (Fe₂O₃·nH₂O) yang rapuh."
+            },
+            {
+                id: 2,
+                title: "3. Beras ditumbuk halus menjadi tepung beras",
+                type: "fisika",
+                exp: "Benar! Perubahan Fisika karena hanya mengalami perubahan ukuran butiran tanpa terbentuk zat baru."
+            },
+            {
+                id: 3,
+                title: "4. Singkong rebus diberi ragi lalu difermentasi menjadi tape",
+                type: "kimia",
+                exp: "Benar! Perubahan Kimia karena ragi mengubah pati (karbohidrat) menjadi glukosa, alkohol, dan gas CO₂ sehingga rasa dan aromanya berubah."
+            },
+            {
+                id: 4,
+                title: "5. Batang lilin meleleh saat dipanaskan",
+                type: "fisika",
+                exp: "Benar! Perubahan Fisika karena lilin hanya mengalami perubahan wujud dari padat menjadi cair dan akan memadat kembali saat dingin."
+            },
+            {
+                id: 5,
+                title: "6. Selembar kertas dibakar hingga berubah menjadi abu dan asap",
+                type: "kimia",
+                exp: "Benar! Perubahan Kimia karena pembakaran menghasilkan zat baru (abu karbon, gas CO₂, dan uap air) yang tidak dapat kembali menjadi kertas."
+            }
+        ];
+
+        let sortUserState = new Array(sortEventsData.length).fill(null);
+
+        function renderSortGame() {
+            const grid = document.getElementById('sort-game-grid');
+            grid.innerHTML = sortEventsData.map((item, idx) => {
+                const pick = sortUserState[idx];
+                const isAnswered = pick !== null;
+                const isRight = isAnswered && pick === item.type;
+
+                let cardCls = 'sort-card';
+                if (isAnswered) cardCls += isRight ? ' is-correct' : ' is-wrong';
+
+                return `
+                    <div class="${cardCls}">
+                        <strong style="font-size: 0.88rem; color: var(--text-dark);">${item.title}</strong>
+                        <div class="sort-btn-row">
+                            <button class="sort-choice-btn ${pick === 'fisika' ? 'active-fisika' : ''}" onclick="pickSortChoice(${idx}, 'fisika')">
+                                🧊 Perubahan Fisika
+                            </button>
+                            <button class="sort-choice-btn ${pick === 'kimia' ? 'active-kimia' : ''}" onclick="pickSortChoice(${idx}, 'kimia')">
+                                🔥 Perubahan Kimia
+                            </button>
+                        </div>
+                        <p class="sort-exp-txt ${isAnswered ? 'show' : ''}">
+                            ${isRight ? '✅ ' : '❌ Kurang tepat! '} ${item.exp}
+                        </p>
+                    </div>
+                `;
+            }).join('');
+
+            const correctSum = sortEventsData.filter((it, i) => sortUserState[i] === it.type).length;
+            document.getElementById('sort-score-badge').textContent = `Skor Benar: ${correctSum} / 6`;
+        }
+
+        function pickSortChoice(idx, type) {
+            sortUserState[idx] = type;
+            renderSortGame();
+        }
+
+        function resetSortGame() {
+            sortUserState = new Array(sortEventsData.length).fill(null);
+            renderSortGame();
+        }
+
+        // =========================================================================
+        // 6. TAB 3 - 5 CONTOH SOAL & PEMBAHASAN BERTAHAP
+        // =========================================================================
+        const examplesData = [
+            {
+                num: 1,
+                topic: "Susunan & Gerak Partikel Berdasarkan Perubahan Wujud",
+                q: "Sebotol parfum semprot dibuka tutupnya di sudut ruang kelas. Beberapa detik kemudian, aroma harum parfum tercium hingga ke seluruh sudut kelas. Jelaskan fenomena tersebut berdasarkan model partikel zat dan perubahan wujud yang terjadi!",
+                diketahui: "• Parfum cair disemprotkan di sudut ruang kelas.\n• Aroma parfum menyebar cepat ke seluruh ruangan.",
+                ditanya: "Penjelasan berdasarkan model partikel zat dan perubahan wujud yang terjadi = ...?",
+                rumus: "Konsep Perubahan Wujud (Menguap) & Sifat Gerak Partikel Zat Gas.",
+                langkah: "1. Perubahan Wujud yang Terjadi:\n   Cairan parfum menyerap kalor dari udara sekitar sehingga cepat menguap berubah wujud dari zat cair menjadi zat gas.\n2. Analisis Berdasarkan Model Partikel:\n   • Pada wujud gas, gaya tarik-menarik antarpartikel sangat lemah dan jarak antarpartikel sangat berjauhan.\n   • Partikel-partikel gas parfum bergerak sangat cepat dan acak ke segala arah (berdifusi bercampur dengan partikel udara) sehingga aromanya segera memenuhi seluruh ruangan kelas.",
+                akhir: "Parfum menguap menjadi gas; partikel gas bergerak bebas sangat cepat ke segala arah"
+            },
+            {
+                num: 2,
+                topic: "Analisis Grafik Pemanasan Es Menjadi Uap Air",
+                q: "Perhatikan deskripsi grafik pemanasan 100 gram es batu bersuhu −10°C hingga menjadi uap air bersuhu 110°C berikut:\n• Segmen A–B: Suhu naik dari −10°C menjadi 0°C.\n• Segmen B–C: Garis mendatar tetap pada suhu 0°C.\n• Segmen C–D: Suhu naik dari 0°C menjadi 100°C.\n• Segmen D–E: Garis mendatar tetap pada suhu 100°C.\n• Segmen E–F: Suhu naik dari 100°C menjadi 110°C.\nIdentifikasilah wujud zat pada segmen A–B, C–D, dan E–F, serta jelaskan proses perubahan wujud dan alasan suhu tetap konstan pada segmen B–C dan D–E!",
+                diketahui: "• Segmen A–B (−10°C → 0°C), Segmen B–C (tetap 0°C), Segmen C–D (0°C → 100°C), Segmen D–E (tetap 100°C), Segmen E–F (100°C → 110°C).",
+                ditanya: "Wujud zat pada segmen A–B, C–D, E–F serta proses dan alasan suhu konstan pada segmen B–C & D–E = ...?",
+                rumus: "Titik Leleh Air = 0°C; Titik Didih Air = 100°C; Kalor Laten Perubahan Wujud.",
+                langkah: "1. Identifikasi Wujud Zat:\n   • Segmen A–B (di bawah 0°C): Wujud zat PADAT (es).\n   • Segmen C–D (antara 0°C dan 100°C): Wujud zat CAIR (air).\n   • Segmen E–F (di atas 100°C): Wujud zat GAS (uap air).\n2. Proses & Alasan Suhu Konstan:\n   • Segmen B–C (0°C): Terjadi proses MENCAIR (padat + cair). Suhu tetap 0°C karena kalor yang diserap digunakan sepenuhnya untuk melemahkan ikatan antarpartikel es, bukan untuk menaikkan suhu.\n   • Segmen D–E (100°C): Terjadi proses MENGUAP / MENDIDIH (cair + gas). Suhu tetap 100°C karena kalor digunakan untuk memutus gaya tarik antarpartikel air menjadi uap.",
+                akhir: "A–B: Padat, C–D: Cair, E–F: Gas | B–C: Mencair (0°C), D–E: Mendidih (100°C)"
+            },
+            {
+                num: 3,
+                topic: "Analisis Peristiwa Perubahan Fisika vs Perubahan Kimia",
+                q: "Perhatikan empat peristiwa dalam kehidupan sehari-hari berikut:\n(1) Ibu membuat karamel dengan memanaskan gula pasir hingga meleleh, berwarna cokelat tua, dan berbau harum khas.\n(2) Adik melarutkan 2 sendok gula pasir ke dalam segelas air hangat hingga tidak terlihat butirannya.\n(3) Petani garam menguapkan air laut di tambak hingga terbentuk kristal garam dapur.\n(4) Petasan yang dinyalakan meledak menghasilkan cahaya terang, bunyi keras, dan asap.\nKelompokkan peristiwa di atas ke dalam Perubahan Fisika dan Perubahan Kimia disertai alasan ilmiahnya!",
+                diketahui: "• Empat peristiwa: (1) pemanasan gula menjadi karamel, (2) pelarutan gula dalam air, (3) pengkristalan garam dari air laut, (4) ledakan petasan.",
+                ditanya: "Pengelompokan ke Perubahan Fisika dan Perubahan Kimia beserta alasannya = ...?",
+                rumus: "Perubahan Fisika = tidak ada zat baru (sifat zat tetap); Perubahan Kimia = terbentuk zat baru (perubahan warna, bau, suhu, cahaya, gas).",
+                langkah: "• Kelompok Perubahan Fisika: Peristiwa (2) dan (3).\n  Alasan: Pada pelarutan gula (2) dan kristalisasi garam (3), tidak terbentuk zat baru. Sifat manis gula dan sifat asin garam tetap ada serta dapat dipisahkan kembali secara fisika (penguapan/kristalisasi).\n\n• Kelompok Perubahan Kimia: Peristiwa (1) dan (4).\n  Alasan: Pada pembuatan karamel (1), pemanasan berlebih menguraikan molekul gula menjadi zat baru yang ditandai perubahan warna menjadi cokelat dan timbulnya aroma baru. Pada petasan (4), terjadi reaksi pembakaran cepat yang menghasilkan zat baru berupa gas, asap, cahaya, dan panas.",
+                akhir: "Perubahan Fisika: (2) dan (3)   |   Perubahan Kimia: (1) dan (4)"
+            },
+            {
+                num: 4,
+                topic: "Perhitungan Massa Jenis Benda Tak Beraturan & Konversi ke kg/m³",
+                q: "Seorang siswa menemukan sebuah bongkahan mineral tak beraturan dan menimbangnya menggunakan neraca sehingga diperoleh massa 216 gram. Ketika bongkahan mineral tersebut dimasukkan ke dalam gelas ukur berisi 50 mL air, permukaan air naik menjadi 130 mL. Hitunglah massa jenis mineral tersebut dalam satuan g/cm³ dan ubahlah ke dalam Satuan Internasional (kg/m³)!",
+                diketahui: "• Massa mineral (m) = 216 gram\n• Volume awal air (V₁) = 50 mL\n• Volume akhir air + mineral (V₂) = 130 mL\n• Kesetaraan satuan: 1 mL = 1 cm³ dan 1 g/cm³ = 1.000 kg/m³",
+                ditanya: "Massa jenis mineral (ρ) dalam g/cm³ dan kg/m³ = ...?",
+                rumus: "V_benda = V₂ − V₁   dan   ρ = m / V",
+                langkah: "1. Menghitung Volume Bongkahan Mineral:\n   ΔV = V₂ − V₁ = 130 mL − 50 mL = 80 mL = 80 cm³.\n2. Menghitung Massa Jenis dalam g/cm³:\n   ρ = m / V = 216 g / 80 cm³ = 2,7 g/cm³.\n3. Mengonversi ke Satuan Internasional (kg/m³):\n   ρ = 2,7 × 1.000 kg/m³ = 2.700 kg/m³.",
+                akhir: "ρ = 2,7 g/cm³ = 2.700 kg/m³"
+            },
+            {
+                num: 5,
+                topic: "Prediksi Posisi 4 Benda dalam Dua Jenis Zat Cair Berbeda",
+                q: "Empat buah balok berbeda jenis memiliki data massa dan volume sebagai berikut:\n• Balok P: massa = 40 g, volume = 50 cm³\n• Balok Q: massa = 60 g, volume = 60 cm³\n• Balok R: massa = 75 g, volume = 50 cm³\n• Balok S: massa = 96 g, volume = 80 cm³\nPrediksikan posisi keempat balok tersebut (mengapung, melayang, atau tenggelam) apabila dimasukkan ke dalam:\na) Bejana 1 berisi Air Murni (ρ_air = 1,00 g/cm³)\nb) Bejana 2 berisi Gliserin (ρ_gliserin = 1,20 g/cm³)",
+                diketahui: "• Balok P (m = 40 g, V = 50 cm³); Balok Q (m = 60 g, V = 60 cm³); Balok R (m = 75 g, V = 50 cm³); Balok S (m = 96 g, V = 80 cm³).\n• ρ_air = 1,00 g/cm³; ρ_gliserin = 1,20 g/cm³.",
+                ditanya: "Posisi Balok P, Q, R, dan S di dalam Air Murni dan Gliserin = ...?",
+                rumus: "ρ = m / V   |   Mengapung: ρ_benda < ρ_cair; Melayang: ρ_benda = ρ_cair; Tenggelam: ρ_benda > ρ_cair",
+                langkah: "1. Menghitung Massa Jenis Masing-Masing Balok:\n   • ρ_P = 40 g / 50 cm³ = 0,80 g/cm³\n   • ρ_Q = 60 g / 60 cm³ = 1,00 g/cm³\n   • ρ_R = 75 g / 50 cm³ = 1,50 g/cm³\n   • ρ_S = 96 g / 80 cm³ = 1,20 g/cm³\n\n2. Prediksi Posisi di dalam Air Murni (ρ_air = 1,00 g/cm³):\n   • Balok P (0,80 < 1,00) → MENGAPUNG\n   • Balok Q (1,00 = 1,00) → MELAYANG\n   • Balok R (1,50 > 1,00) → TENGGELAM\n   • Balok S (1,20 > 1,00) → TENGGELAM\n\n3. Prediksi Posisi di dalam Gliserin (ρ_gliserin = 1,20 g/cm³):\n   • Balok P (0,80 < 1,20) → MENGAPUNG\n   • Balok Q (1,00 < 1,20) → MENGAPUNG\n   • Balok R (1,50 > 1,20) → TENGGELAM\n   • Balok S (1,20 = 1,20) → MELAYANG",
+                akhir: "Air: P mengapung, Q melayang, R & S tenggelam | Gliserin: P & Q mengapung, S melayang, R tenggelam"
+            }
+        ];
+
+        function renderExamples() {
+            const container = document.getElementById('examples-container');
+            container.innerHTML = examplesData.map((ex, idx) => `
+                <div class="ex-card">
+                    <div class="ex-head">
+                        <span class="ex-num">Contoh Soal #${ex.num}</span>
+                        <span class="ex-topic">${ex.topic}</span>
+                    </div>
+                    <p class="ex-q-text">${ex.q}</p>
+                    <button class="btn-sol" id="btn-sol-${idx}" onclick="toggleExample(${idx})">
+                        👁️ Tampilkan Pembahasan
+                    </button>
+                    <div class="ex-sol-box" id="sol-box-${idx}">
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Diketahui:</span>\n${ex.diketahui}</div>
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Ditanya:</span>\n${ex.ditanya}</div>
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Rumus / Konsep:</span>\n<code>${ex.rumus}</code></div>
+                        <div class="sol-step" style="white-space: pre-line;"><span class="sol-lbl">Langkah Penyelesaian:</span>\n${ex.langkah}</div>
+                        <div class="sol-step"><span class="sol-lbl">Kesimpulan Jawaban:</span> <span class="final-ans-pill">${ex.akhir}</span></div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleExample(idx) {
+            const box = document.getElementById(`sol-box-${idx}`);
+            const btn = document.getElementById(`btn-sol-${idx}`);
+            box.classList.toggle('open');
+            btn.textContent = box.classList.contains('open') ? '🙈 Sembunyikan Pembahasan' : '👁️ Tampilkan Pembahasan';
+        }
+
+        let allExamplesVisible = false;
+        function toggleAllExamples() {
+            allExamplesVisible = !allExamplesVisible;
+            document.getElementById('btn-toggle-all-ex').textContent = allExamplesVisible ? 'Sembunyikan Semua Pembahasan' : 'Tampilkan Semua Pembahasan';
+            examplesData.forEach((_, idx) => {
+                const box = document.getElementById(`sol-box-${idx}`);
+                const btn = document.getElementById(`btn-sol-${idx}`);
+                if (allExamplesVisible) {
+                    box.classList.add('open');
+                    btn.textContent = '🙈 Sembunyikan Pembahasan';
+                } else {
+                    box.classList.remove('open');
+                    btn.textContent = '👁️ Tampilkan Pembahasan';
+                }
+            });
+        }
+
+        // =========================================================================
+        // 7. TAB 4 - LATIHAN SOAL EVALUASI INTERAKTIF (10 BUTIR)
+        // =========================================================================
+        const originalQuizData = [
+            {
+                id: 1,
+                q: "Perhatikan pernyataan sifat-sifat partikel suatu zat berikut:\n(1) Jarak antarpartikel sangat berjauhan dan susunannya tidak teratur.\n(2) Gaya tarik-menarik antarpartikel sangat lemah.\n(3) Partikel bergerak bebas dengan kecepatan tinggi ke segala arah.\nZat yang memiliki sifat-sifat partikel tersebut adalah...",
+                opts: [
+                    "Besi dan kayu jati",
+                    "Air murni dan minyak goreng",
+                    "Gas oksigen dan uap air",
+                    "Es batu dan garam dapur"
+                ],
+                ans: 2,
+                exp: "Partikel yang berjauhan, gaya tariknya sangat lemah, dan bergerak bebas sangat cepat ke segala arah merupakan ciri khas zat berwujud GAS (seperti oksigen dan uap air)."
+            },
+            {
+                id: 2,
+                q: "Saat kita menuangkan air dingin bersuhu 4°C ke dalam gelas kaca, beberapa saat kemudian muncul titik-titik air pada permukaan dinding luar gelas. Peristiwa perubahan wujud yang terjadi dan proses kalornya adalah...",
+                opts: [
+                    "Menguap karena udara di luar gelas menyerap kalor dari es",
+                    "Mengembun karena uap air di udara sekitar gelas melepaskan kalor",
+                    "Menyublim karena es di dalam gelas berubah langsung menjadi gas",
+                    "Membeku karena dinding luar gelas menyerap kalor dari udara"
+                ],
+                ans: 1,
+                exp: "Uap air (gas) di udara sekitar gelas yang hangat bersentuhan dengan dinding gelas dingin sehingga melepaskan kalor dan berubah menjadi titik-titik air (mengembun)."
+            },
+            {
+                id: 3,
+                q: "Kelompok perubahan wujud berikut yang seluruhnya MEMERLUKAN (MENYERAP) KALOR adalah...",
+                opts: [
+                    "Mencair, menguap, dan menyublim",
+                    "Membeku, mengembun, dan mengkristal",
+                    "Mencair, membeku, dan menguap",
+                    "Mengembun, menyublim, dan mengkristal"
+                ],
+                ans: 0,
+                exp: "Perubahan wujud yang menyerap kalor meliputi mencair (padat → cair), menguap (cair → gas), dan menyublim (padat → gas)."
+            },
+            {
+                id: 4,
+                q: "Kapur barus (kamper) yang diletakkan di dalam lemari pakaian lama-kelamaan mengecil dan habis, sementara lemari menjadi harum. Perubahan wujud yang dialami kapur barus disebut...",
+                opts: [
+                    "Mengkristal",
+                    "Mengembun",
+                    "Menyublim",
+                    "Melebur"
+                ],
+                ans: 2,
+                exp: "Kapur barus berwujud padat berubah langsung menjadi gas tanpa melalui fase cair terlebih dahulu; peristiwa ini dinamakan menyublim."
+            },
+            {
+                id: 5,
+                q: "Perhatikan beberapa peristiwa dalam kehidupan sehari-hari berikut:\n(1) Beras digiling menjadi tepung beras\n(2) Susu segar berubah menjadi masam dan menggumpal\n(3) Kawat tembaga dipanaskan hingga memuai\n(4) Kayu bakar dibakar menjadi arang dan asap\nPeristiwa yang termasuk PERUBAHAN KIMIA ditunjukkan oleh nomor...",
+                opts: [
+                    "(1) dan (2)",
+                    "(1) dan (3)",
+                    "(2) dan (4)",
+                    "(3) dan (4)"
+                ],
+                ans: 2,
+                exp: "Susu masam (2) dan pembakaran kayu menjadi arang (4) menghasilkan zat baru dengan sifat berbeda sehingga termasuk perubahan kimia. Penggilingan beras (1) dan pemuaian tembaga (3) adalah perubahan fisika."
+            },
+            {
+                id: 6,
+                q: "Ketika serbuk soda kue dimasukkan ke dalam larutan cuka dapur di dalam tabung reaksi, segera muncul banyak gelembung-gelembung dan dinding tabung terasa lebih dingin. Ciri reaksi kimia yang tampak pada percobaan tersebut adalah...",
+                opts: [
+                    "Terbentuknya endapan padat dan perubahan warna",
+                    "Terbentuknya gas dan perubahan suhu",
+                    "Terbentuknya kristal garam dan cahaya",
+                    "Perubahan ukuran partikel tanpa zat baru"
+                ],
+                ans: 1,
+                exp: "Gelembung yang muncul menandakan terbentuknya gas baru (karbon dioksida), sedangkan tabung yang terasa dingin menunjukkan terjadinya perubahan suhu (reaksi endoterm)."
+            },
+            {
+                id: 7,
+                q: "Sebuah kubus logam memiliki massa 270 gram dan volume 100 cm³. Massa jenis kubus logam tersebut jika dinyatakan dalam Satuan Internasional (SI) adalah...",
+                opts: [
+                    "2,7 kg/m³",
+                    "270 kg/m³",
+                    "2.700 kg/m³",
+                    "27.000 kg/m³"
+                ],
+                ans: 2,
+                exp: "ρ = m / V = 270 g / 100 cm³ = 2,7 g/cm³. Karena 1 g/cm³ = 1.000 kg/m³, maka 2,7 × 1.000 = 2.700 kg/m³."
+            },
+            {
+                id: 8,
+                q: "Perhatikan tabel hasil pengukuran massa dan volume empat benda berikut!\nBenda | Massa (g) | Volume (cm³)\nK | 24 | 30\nL | 50 | 25\nM | 45 | 50\nN | 80 | 40\nJika keempat benda dimasukkan ke dalam bak berisi air (ρ_air = 1,0 g/cm³), benda yang akan MENGAPUNG di permukaan air adalah...",
+                opts: [
+                    "Benda K dan M",
+                    "Benda L dan N",
+                    "Benda K dan L",
+                    "Benda M dan N"
+                ],
+                ans: 0,
+                exp: "Massa jenis tiap benda: ρ_K = 24/30 = 0,8 g/cm³; ρ_L = 50/25 = 2,0 g/cm³; ρ_M = 45/50 = 0,9 g/cm³; ρ_N = 80/40 = 2,0 g/cm³. Benda K (0,8) dan M (0,9) memiliki ρ < 1,0 g/cm³ sehingga mengapung."
+            },
+            {
+                id: 9,
+                q: "Sebutir telur ayam segar tenggelam saat dimasukkan ke dalam gelas berisi air tawar. Namun, ketika ke dalam air tersebut ditambahkan 4 sendok garam dapur lalu diaduk hingga larut, telur perlahan naik hingga melayang di tengah larutan. Penyebab peristiwa tersebut adalah...",
+                opts: [
+                    "Massa jenis telur berkurang drastis karena menyerap air",
+                    "Massa jenis larutan garam bertambah hingga sama dengan massa jenis telur",
+                    "Volume telur membesar sehingga menjadi lebih ringan dari udara",
+                    "Garam dapur mengubah telur menjadi zat gas"
+                ],
+                ans: 1,
+                exp: "Penambahan garam terlarut meningkatkan massa jenis cairan (ρ_larutan) hingga nilainya sama dengan massa jenis telur (ρ_telur = ρ_larutan), menyebabkan telur melayang."
+            },
+            {
+                id: 10,
+                q: "Dalam sebuah gelas kaca dituangkan tiga jenis cairan yang tidak saling bercampur secara bersamaan: Air (ρ = 1,00 g/cm³), Minyak Goreng (ρ = 0,80 g/cm³), dan Sirup Kental (ρ = 1,30 g/cm³). Urutan lapisan cairan dari yang PALING ATAS hingga PALING BAWAH adalah...",
+                opts: [
+                    "Sirup kental – Air – Minyak goreng",
+                    "Air – Minyak goreng – Sirup kental",
+                    "Minyak goreng – Air – Sirup kental",
+                    "Minyak goreng – Sirup kental – Air"
+                ],
+                ans: 2,
+                exp: "Cairan dengan massa jenis paling kecil berada di lapisan paling atas, sedangkan yang paling besar berada di dasar. Urutan dari atas ke bawah: Minyak goreng (0,80) – Air (1,00) – Sirup kental (1,30)."
+            }
+        ];
+
+        let quizData = JSON.parse(JSON.stringify(originalQuizData));
+        let userChoices = new Array(quizData.length).fill(null);
+        let quizGraded = false;
+
+        function shuffleQuiz() {
+            const cloned = JSON.parse(JSON.stringify(originalQuizData));
+            for (let i = cloned.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [cloned[i], cloned[j]] = [cloned[j], cloned[i]];
+            }
+            quizData = cloned;
+            resetQuiz(true);
+        }
+
+        function renderJumpBar() {
+            const bar = document.getElementById('q-jump-bar');
+            const dots = quizData.map((q, idx) => {
+                let cls = 'q-dot';
+                if (!quizGraded) {
+                    if (userChoices[idx] !== null) cls += ' answered';
+                } else {
+                    cls += userChoices[idx] === q.ans ? ' ok' : ' bad';
+                }
+                return `<button class="${cls}" onclick="jumpToQ(${idx})">${idx + 1}</button>`;
+            }).join('');
+
+            bar.innerHTML = `
+                <div class="q-dots-wrap">
+                    <span style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-right: 0.3rem;">Navigasi Nomor:</span>
+                    ${dots}
+                </div>
+                <button class="btn-shuffle" onclick="shuffleQuiz()" title="Acak ulang urutan 10 soal">🔀 Acak Urutan Soal</button>
+            `;
+        }
+
+        function jumpToQ(idx) {
+            const el = document.getElementById(`quiz-item-${idx}`);
+            if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function renderQuiz() {
+            const container = document.getElementById('quiz-list-container');
+            const letters = ['A', 'B', 'C', 'D'];
+
+            container.innerHTML = quizData.map((item, qIdx) => {
+                const chosen = userChoices[qIdx];
+
+                return `
+                    <div class="quiz-card" id="quiz-item-${qIdx}">
+                        <div class="quiz-top">
+                            <div class="quiz-num-label">
+                                <span>${qIdx + 1}</span>
+                                Butir Soal Nomor ${qIdx + 1}
+                            </div>
+                            ${chosen !== null && !quizGraded ? '<span style="font-size: 0.74rem; font-weight: 700; color: #3730a3;">✓ Terpilih</span>' : ''}
+                        </div>
+                        <p class="quiz-q">${item.q}</p>
+                        <div class="opts-col">
+                            ${item.opts.map((optStr, oIdx) => {
+                                let cls = 'opt-btn';
+                                let badge = '';
+
+                                if (!quizGraded) {
+                                    if (chosen === oIdx) cls += ' selected';
+                                } else {
+                                    if (oIdx === item.ans) {
+                                        cls += ' correct';
+                                        badge = '✅ Kunci Jawaban';
+                                    } else if (chosen === oIdx && chosen !== item.ans) {
+                                        cls += ' wrong';
+                                        badge = '❌ Jawabanmu';
+                                    }
+                                }
+
+                                return `
+                                    <button class="${cls}" onclick="pickOption(${qIdx}, ${oIdx})" ${quizGraded ? 'disabled' : ''}>
+                                        <span class="opt-left">
+                                            <span class="opt-letter">${letters[oIdx]}</span>
+                                            <span>${optStr}</span>
+                                        </span>
+                                        ${badge ? `<span style="font-size: 0.78rem; font-weight: 800; white-space: nowrap;">${badge}</span>` : ''}
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+
+                        ${quizGraded ? `
+                            <div class="quiz-exp ${chosen === item.ans ? 'is-ok' : ''}">
+                                <strong>${chosen === item.ans ? '🎉 Jawaban Benar!' : `💡 Kunci Jawaban: ${letters[item.ans]} • Pembahasan:`}</strong><br>
+                                ${item.exp}
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+
+            const doneCount = userChoices.filter(x => x !== null).length;
+            document.getElementById('quiz-progress-lbl').textContent = `${doneCount} / 10`;
+            renderJumpBar();
+        }
+
+        function pickOption(qIdx, oIdx) {
+            if (quizGraded) return;
+            userChoices[qIdx] = oIdx;
+            document.getElementById('quiz-warn').style.display = 'none';
+            renderQuiz();
+        }
+
+        function gradeQuiz() {
+            const firstUnanswered = userChoices.findIndex(x => x === null);
+            if (firstUnanswered !== -1) {
+                const warn = document.getElementById('quiz-warn');
+                warn.style.display = 'block';
+                warn.textContent = `⚠️ Soal nomor ${firstUnanswered + 1} belum dijawab. Silakan lengkapi seluruh 10 soal terlebih dahulu!`;
+                jumpToQ(firstUnanswered);
+                const card = document.getElementById(`quiz-item-${firstUnanswered}`);
+                card.style.borderColor = '#d97706';
+                setTimeout(() => { card.style.borderColor = '#e2e8f0'; }, 2000);
+                return;
+            }
+
+            quizGraded = true;
+            let rightCount = 0;
+            quizData.forEach((item, idx) => {
+                if (userChoices[idx] === item.ans) rightCount++;
+            });
+
+            const wrongCount = quizData.length - rightCount;
+            const totalScore = rightCount * 10;
+
+            const nama = document.getElementById('siswa-nama').value.trim() || 'Siswa Kelas VII';
+            const kelas = document.getElementById('siswa-kelas').value.trim() || '-';
+            const absen = document.getElementById('siswa-absen').value.trim() || '-';
+
+            document.getElementById('result-score').textContent = totalScore;
+            document.getElementById('result-student').textContent = `Nama Siswa: ${nama}  |  Kelas: ${kelas}  |  No. Absen: ${absen}`;
+            document.getElementById('result-stats').textContent = `✅ Jawaban Benar: ${rightCount} soal   •   ❌ Jawaban Salah: ${wrongCount} soal`;
+
+            let predikat = 'Predikat: Perlu Bimbingan';
+            if (totalScore >= 90) predikat = '🏆 Predikat: Sangat Baik';
+            else if (totalScore >= 80) predikat = '🌟 Predikat: Baik';
+            else if (totalScore >= 70) predikat = '📘 Predikat: Cukup';
+            else predikat = '🧭 Predikat: Perlu Bimbingan';
+
+            document.getElementById('result-predikat').textContent = predikat;
+            document.getElementById('result-banner').classList.add('show');
+            document.getElementById('btn-submit-eval').disabled = true;
+
+            renderQuiz();
+            document.getElementById('result-banner').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function resetQuiz(keepShuffled) {
+            if (!keepShuffled) {
+                quizData = JSON.parse(JSON.stringify(originalQuizData));
+            }
+            userChoices = new Array(quizData.length).fill(null);
+            quizGraded = false;
+            document.getElementById('result-banner').classList.remove('show');
+            document.getElementById('quiz-warn').style.display = 'none';
+            document.getElementById('btn-submit-eval').disabled = false;
+            renderQuiz();
+            if (!keepShuffled) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // =========================================================================
+        // 8. INISIALISASI HALAMAN SAAT DIMUAT
+        // =========================================================================
+        window.addEventListener('DOMContentLoaded', () => {
+            renderAccordion();
+            initParticles();
+            selectSubstance('water');
+            requestAnimationFrame(animateParticlesLoop);
+            updateDensityLab();
+            renderSortGame();
+            renderExamples();
+            renderQuiz();
+        });
+    </script>
+</body>
+</html>
